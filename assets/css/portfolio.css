@@ -1281,6 +1281,43 @@
 .catalog-card:hover .art-logo .catalog-image { transform: none; }
 .art-logo .catalog-demo { background: #fff9f1ed; border-color: #fff9f1; }
 
+.logo-cover-action {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border: 1px solid #ffffff38;
+  border-radius: 999px;
+  background: #191619;
+  color: #fff;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.logo-cover-action svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+.art-logo .project-preview:focus-visible .logo-cover-action { opacity: 1; }
+
+@media (hover: hover) {
+  .art-logo .project-preview:hover .logo-cover-action { opacity: 1; }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .catalog-card:hover .art-logo .catalog-image { transform: scale(1.06); }
+  .logo-cover-action { transition: opacity 180ms ease-out; }
+}
+
 
 /* Preserve the complete device compositions in the project covers. */
 .catalog-art.art-devices { aspect-ratio: 3 / 2; }
