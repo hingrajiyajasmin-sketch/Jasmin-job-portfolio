@@ -29,9 +29,8 @@
     }
     filters.forEach(button => button.addEventListener("click", () => {
       activeCategory = button.dataset.category;
-      // All supplied app projects are immediately discoverable in their own tab.
-      limit = activeCategory === "Mobile App"
-        ? cards.filter(card => card.dataset.category === activeCategory).length
+      limit = activeCategory === "Mobile App" || activeCategory === "Logo Design"
+        ? Infinity
         : pageSize;
       updateCollection();
     }));

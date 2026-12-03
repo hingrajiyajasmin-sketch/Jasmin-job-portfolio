@@ -52,7 +52,11 @@
       dialog.dataset.projectType = project.mobilePresentation ? "mobile" : "website";
 
       Object.entries(fields).forEach(([key, element]) => {
-        element.textContent = project[key];
+        element.textContent = project[key] || "";
+        if (key === "idea" || key === "direction") {
+          element.hidden = !project[key];
+          element.previousElementSibling.hidden = element.hidden;
+        }
       });
       document.getElementById("case-study-kind").textContent = project.sample ? "Design concept" : (project.label || project.discipline);
       const image = document.getElementById("case-study-image");

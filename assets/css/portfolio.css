@@ -1276,6 +1276,11 @@
 .art-devices .catalog-image { object-fit: contain; }
 .art-devices .catalog-demo { background: #fff9f1ed; border-color: #fff9f1; }
 
+.art-logo { aspect-ratio: 16 / 9; background: #f5f3f0; }
+.art-logo .catalog-image { object-fit: contain; }
+.catalog-card:hover .art-logo .catalog-image { transform: none; }
+.art-logo .catalog-demo { background: #fff9f1ed; border-color: #fff9f1; }
+
 
 /* Preserve the complete device compositions in the project covers. */
 .catalog-art.art-devices { aspect-ratio: 3 / 2; }
