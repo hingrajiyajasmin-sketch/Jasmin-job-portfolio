@@ -6,6 +6,11 @@
     const presentation = project.mobilePresentation;
     const [x, y, width, height] = screen.rect;
     const enhancement = screen.enhancedSource;
+    const omittedRows = interactive && !enhancement ? screen.previewOmittedRows : null;
+    const slices = omittedRows
+      ? [[0, omittedRows[0]], [omittedRows[1], height - omittedRows[1]]]
+      : [[0, height]];
+    const contentHeight = slices.reduce((total, [, rows]) => total + rows, 0);
     const hardware = document.createElement("div");
     hardware.className = `mobile-hardware mobile-hardware--${presentation.device}`;
     hardware.dataset.screenLabel = screen.label;
@@ -17,28 +22,30 @@
     const window = document.createElement("div");
     window.className = "mobile-screen-window";
     window.style.aspectRatio = `${width} / ${screen.viewportHeight}`;
-    if (interactive && height > screen.viewportHeight + 1) {
+    if (interactive && contentHeight > screen.viewportHeight + 1) {
       window.classList.add("is-scrollable");
       window.tabIndex = 0;
       window.setAttribute("role", "region");
       window.setAttribute("aria-label", `${screen.label}: scroll to explore the full screen`);
     }
-    const crop = document.createElement("div");
-    crop.className = "mobile-screen-crop";
-    crop.style.aspectRatio = `${width} / ${height}`;
-    const image = document.createElement("img");
-    image.src = enhancement ? enhancement.image : project.originalDesign;
-    image.alt = interactive ? `${project.brand}: ${screen.label}, ${enhancement ? "enhanced interface" : "original supplied interface"}.` : "";
-    image.width = enhancement ? enhancement.width : presentation.sourceWidth;
-    image.height = enhancement ? enhancement.height : presentation.sourceHeight;
-    image.decoding = "async";
-    image.loading = interactive ? "lazy" : "eager";
-    image.draggable = false;
-    image.style.width = enhancement ? "100%" : `${presentation.sourceWidth / width * 100}%`;
-    image.style.left = enhancement ? "0" : `${-x / width * 100}%`;
-    image.style.top = enhancement ? "0" : `${-y / height * 100}%`;
-    crop.append(image);
-    window.append(crop);
+    for (const [offset, rows] of slices) {
+      const crop = document.createElement("div");
+      crop.className = "mobile-screen-crop";
+      crop.style.aspectRatio = `${width} / ${rows}`;
+      const image = document.createElement("img");
+      image.src = enhancement ? enhancement.image : project.originalDesign;
+      image.alt = interactive && offset === 0 ? `${project.brand}: ${screen.label}.` : "";
+      image.width = enhancement ? enhancement.width : presentation.sourceWidth;
+      image.height = enhancement ? enhancement.height : presentation.sourceHeight;
+      image.decoding = "async";
+      image.loading = interactive ? "lazy" : "eager";
+      image.draggable = false;
+      image.style.width = enhancement ? "100%" : `${presentation.sourceWidth / width * 100}%`;
+      image.style.left = enhancement ? "0" : `${-x / width * 100}%`;
+      image.style.top = enhancement ? "0" : `${-(y + offset) / rows * 100}%`;
+      crop.append(image);
+      window.append(crop);
+    }
     hardware.append(sideKeys, window);
     return hardware;
   }
@@ -89,7 +96,7 @@
       ? "Explore the refined lobby alongside the original gameplay and results screens. Swipe across on a small screen, or view the original supplied design."
       : project.mobilePresentation.device === "landscape-phone"
       ? "Explore the original landscape game screens. Swipe across on a small screen, or open the original design for a larger view."
-      : "Explore the original screens. Scroll inside a device for longer views; swipe across on a small screen.";
+      : "Scroll inside a device for longer views, or swipe across on a small screen.";
     const gallery = document.createElement("div");
     gallery.className = "mobile-study-gallery";
     gallery.setAttribute("role", "region");
