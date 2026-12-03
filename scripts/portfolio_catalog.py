@@ -7,6 +7,8 @@ STAR = '<svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M40 8v6
 
 ARROW = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
+EXPLORE_ACTION = f'<span class="cover-action" aria-hidden="true">Explore project {ARROW}</span>'
+
 def device_markup(project, cover_class='catalog-image', cover_alt=''):
     e = lambda value: escape(str(value), quote=True)
     screen = project['deviceScreen']
@@ -22,7 +24,8 @@ def artwork(project):
     if project.get('deviceScreen'):
         return device_markup(project)
     if project.get('image'):
-        return '<img class="catalog-image" src="' + escape(project['image'], quote=True) + '" alt="" loading="lazy">'
+        alt = project.get('imageAlt', '') if project['category'] == 'Logo Design' else ''
+        return f'<img class="catalog-image" src="{escape(project["image"], quote=True)}" alt="{escape(alt, quote=True)}" loading="lazy">'
     art = project['art']
     if art == 'finance':
         return f'<div class="catalog-window finance-preview"><div class="preview-head"><b>{brand}<i>®</i></b><span>Overview · Activity</span></div><div class="preview-finance"><div><small>YOUR EVERYDAY, AT A GLANCE</small><strong>₹24,850<span>.00</span></strong><div class="preview-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="preview-credit"><span>{brand} / everyday</span><b>•••• 2048</b><small>Made for a little more clarity.</small></div></div></div>'
@@ -66,7 +69,7 @@ def render_featured_projects(html, projects, featured_ids):
             raise ValueError(f'Home project {project["id"]} has no supported presentation.')
         featured_class = ' featured-project' if index == 0 else ''
         cards.append(f'''<article class="project-card{featured_class} reveal" data-category="{kind}">
-              <div class="project-art {art_class}" data-device-project="{e(project['id'])}">{preview}<button class="project-preview" type="button" data-project="{e(project['id'])}" aria-label="Explore {e(project['brand'])} {label.lower()}"><span class="cover-action" aria-hidden="true">View<br>project {ARROW}</span></button>{badge}</div>
+              <div class="project-art {art_class}" data-device-project="{e(project['id'])}">{preview}<button class="project-preview" type="button" data-project="{e(project['id'])}" aria-label="Explore {e(project['brand'])} {label.lower()}">{EXPLORE_ACTION}</button>{badge}</div>
               <div class="project-meta"><div><p class="project-type">{e(project['brand'])} / {label}</p><h3>{e(headline)}</h3><p>{e(project['summary'])}</p></div><button type="button" class="project-open" data-project="{e(project['id'])}" aria-label="Read {e(project['brand'])} project details">{ARROW}</button></div>
             </article>''')
     pattern = r'(<div class="project-grid">).*?(</div>\s*<div class="portfolio-cta\b)'
@@ -92,12 +95,16 @@ def render_catalog(html, root):
     for project in projects:
         e = lambda key: escape(str(project[key]), quote=True)
         badge = 'Demo concept' if project.get('sample') else escape(project.get('label', project['discipline']))
-        action = ('<span class="logo-cover-action" aria-hidden="true">Explore project ' + ARROW + '</span>'
-                  if project['category'] == 'Logo Design'
-                  else '<span class="cover-action" aria-hidden="true">Explore<br>project ' + ARROW + '</span>')
+        preview = ''
+        details = ''
+        artwork_attributes = ''
+        if project['category'] != 'Logo Design':
+            artwork_attributes = f' data-device-project="{e("id")}" aria-hidden="true"'
+            preview = f'<button class="project-preview" type="button" data-project="{e("id")}" aria-label="Explore {e("brand")} project">{EXPLORE_ACTION}</button>'
+            details = f'<button class="catalog-open" type="button" data-project="{e("id")}" aria-label="Read {e("brand")} project details">{ARROW}</button>'
         cards.append(f'''<article class="catalog-card reveal" data-category="{e('category')}" data-search="{escape(' '.join(str(project[k]) for k in ('title','brand','industry','discipline','summary')).casefold(), quote=True)}" id="project-{e('id')}">
-          <div class="catalog-art art-{e('art')}" aria-label="{e('brand')} project preview"><div class="catalog-artwork" data-device-project="{e('id')}" aria-hidden="true">{artwork(project)}</div><span class="catalog-demo">{badge}</span><button class="project-preview" type="button" data-project="{e('id')}" aria-label="Explore {e('brand')} project">{action}</button></div>
-          <div class="catalog-meta"><div><p class="catalog-category">{e('industry')} <span> / {e('discipline')}</span></p><h2>{e('title')}</h2><p class="catalog-summary">{e('summary')}</p></div><button class="catalog-open" type="button" data-project="{e('id')}" aria-label="Read {e('brand')} project details">{ARROW}</button></div>
+          <div class="catalog-art art-{e('art')}"><div class="catalog-artwork"{artwork_attributes}>{artwork(project)}</div><span class="catalog-demo">{badge}</span>{preview}</div>
+          <div class="catalog-meta"><div><p class="catalog-category">{e('industry')} <span> / {e('discipline')}</span></p><h2 tabindex="-1">{e('title')}</h2><p class="catalog-summary">{e('summary')}</p></div>{details}</div>
         </article>''')
     html = re.sub(r'(<div id="portfolio-filters"[^>]*>).*?(</div>)', lambda m: m[1] + '\n' + '\n'.join(filters) + '\n' + m[2], html, count=1, flags=re.S)
     html = re.sub(r'(<div id="portfolio-grid"[^>]*>).*?(</div>\s*<div id="portfolio-empty")', lambda m: m[1] + '\n' + '\n'.join(cards) + '\n' + m[2], html, count=1, flags=re.S)

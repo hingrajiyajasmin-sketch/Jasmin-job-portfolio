@@ -111,32 +111,7 @@
     document.getElementById("case-study-contact").addEventListener("click", () => dialog.close());
   }
 
-  function initializePreviewCues() {
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-    document.querySelectorAll(".project-preview").forEach((button) => {
-      const cue = button.querySelector(".cover-action");
-      if (!cue) return;
-
-      button.addEventListener("pointermove", (event) => {
-        if (reducedMotion.matches || event.pointerType !== "mouse") return;
-        const bounds = button.getBoundingClientRect();
-        const clamp = (value, maximum) => Math.min(maximum - 48, Math.max(48, value));
-        cue.style.left = `${clamp(event.clientX - bounds.left, bounds.width)}px`;
-        cue.style.top = `${clamp(event.clientY - bounds.top, bounds.height)}px`;
-        cue.classList.add("follows-pointer");
-      });
-
-      button.addEventListener("pointerleave", () => {
-        cue.classList.remove("follows-pointer");
-        cue.style.removeProperty("left");
-        cue.style.removeProperty("top");
-      });
-    });
-  }
-
   updateCopyright();
   initializeReveals();
   initializeDialogs();
-  initializePreviewCues();
 })();

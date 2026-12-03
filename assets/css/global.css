@@ -492,29 +492,38 @@ dialog p {
 
 .cover-action {
   position: absolute;
-  display: grid;
-  place-content: center;
-  right: 20px;
-  bottom: 20px;
-  width: 78px;
-  height: 78px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.93);
-  color: rgb(105, 89, 111);
+  right: 16px;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border: 1px solid #ffffff38;
+  border-radius: 999px;
+  background: #191619;
+  color: #fff;
   font-size: var(--text-sm);
+  font-weight: 600;
   line-height: 1.2;
-  text-align: center;
-  transform: rotate(-8deg);
+  white-space: nowrap;
   opacity: 0;
-  transition: opacity 200ms, transform 200ms;
   pointer-events: none;
-  box-shadow: rgba(70, 52, 41, 0.063) 0px 5px 20px;
-  font-weight: 500;
 }
 
-.project-preview:hover .cover-action, .project-preview:focus-visible .cover-action {
-  opacity: 1;
-  transform: rotate(0deg);
+.cover-action svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+.project-preview:focus-visible .cover-action { opacity: 1; }
+
+@media (hover: hover) {
+  .project-preview:hover .cover-action { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cover-action { transition: opacity 180ms ease-out; }
 }
 
 .project-type {
@@ -544,19 +553,6 @@ dialog p {
     line-height: 1.75;
     letter-spacing: -0.015em;
   }
-  
-  .cover-action {
-    width: 62px;
-    height: 62px;
-    font-size: var(--text-sm);
-    font-weight: 500;
-  }
-}
-
-.cover-action.follows-pointer {
-  right: auto;
-  bottom: auto;
-  transform: translate(-50%, -50%) !important;
 }
 
 /* Shared primary button */

@@ -39,7 +39,7 @@
       limit += pageSize;
       const visible = updateCollection();
       const firstNew = visible[previousCount];
-      if (firstNew) firstNew.querySelector(".project-preview").focus();
+      firstNew?.querySelector(".project-preview, h2")?.focus();
     });
     document.getElementById("reset-portfolio").addEventListener("click", () => {
       activeCategory = "all";
