@@ -7,24 +7,21 @@ A responsive portfolio built with plain HTML, CSS, and JavaScript. No package in
 ```text
 index.html                      Landing page
 portfolio.html                  Website design project gallery
-contact.html                    Contact page with LinkedIn and project prompts
 assets/
   css/
     global.css                  Shared foundations and components
+    connect.css                 Home contact section
     home.css                    Landing-page sections and banner motion
     portfolio.css               Gallery, filters, and project artwork
-    contact.css                 Contact page layout and illustration
   js/
     global.js                   Reveals, dialogs, preview cues, and year
     device-previews.js          Original-design scrolling inside desktop monitors
     home.js                     Banner, process, and toolkit
     portfolio.js                Category filtering and pagination
-    contact.js                  Form validation, message copy, and delivery settings
   data/
     portfolio-projects.json      Editable project catalog in display order
     featured-projects.json       Three home-page project IDs, in feature order
     toolkit.json                Sample software descriptions
-    contact.json                Contact form email or submission endpoint
   fonts/                        Local DM Sans variable fonts and license
   images/                       Local illustrations and favicon
 scripts/
@@ -95,12 +92,10 @@ The four process cards stay visible without tabs. Their progress bars fill seque
 
 Typography uses locally hosted DM Sans for all site text, with regular and italic variable faces. The global stylesheet defines the body, caption, and heading size tokens; page styles apply them responsively. No external font service is required.
 
-The Contact page sends enquiries to `hingrajiyajasmin@gmail.com` through FormSubmit. Visitors stay on the page with JavaScript enabled, with required name, email, project idea, and message fields, validation, a sending state, duplicate-submit protection, a honeypot, and success/error feedback. Without JavaScript, the form posts to FormSubmit’s submission page. On the first genuine enquiry, FormSubmit sends an activation email to the recipient; click its confirmation link to enable delivery, then submit another enquiry to verify receipt. No API key or server is required. Request acceptance is displayed only after a successful service response; inbox delivery depends on activation and the provider.
+The home page contact section provides a resume download, social links, and click-to-copy email and phone details. The Contact navigation and project enquiry links lead to that section.
 
-Contact destinations are configured in `assets/data/contact.json`: `endpoint` is the native HTTPS submission URL, `ajaxEndpoint` enables in-page JSON POST submission, and `email` supplies the direct-email fallback. Run `python3 scripts/build.py` after changing them. The home contact button opens `contact.html#contact-form`.
+Headers link to Home, Portfolio, and the home contact section. Their Resume links download `assets/documents/jasmin-hingrajiya-resume.pdf` as `Jasmin-Hingrajiya-Resume.pdf` using the browser's native download behavior, including without JavaScript. The supplied CV follows the owner's uploaded reference concept: a one-page layout with an orange first name, purple role title, compact contact row, experience timeline on the left, and skills/education sidebar on the right. It retains the owner's employment dates and contact/portfolio links. The contact row uses compact spacing above a divider spanning both columns. Selected work and decorative statistics remain removed, WebPixel Technologies remains excluded, and no photo was added. To replace the PDF, keep the same path and run `python3 scripts/build.py`; if that file is absent, the generator disables the Resume button.
 
-Headers use page links for Home, Portfolio, and Contact. Their Resume links download `assets/documents/jasmin-hingrajiya-resume.pdf` as `Jasmin-Hingrajiya-Resume.pdf` using the browser's native download behavior, including without JavaScript. The supplied CV follows the owner's uploaded reference concept: a one-page layout with an orange first name, purple role title, compact contact row, experience timeline on the left, and skills/education sidebar on the right. It retains the owner's employment dates and contact/portfolio links. The contact row uses compact spacing above a divider spanning both columns. Selected work and decorative statistics remain removed, WebPixel Technologies remains excluded, and no photo was added. To replace the PDF, keep the same path and run `python3 scripts/build.py`; if that file is absent, the generator disables the Resume button.
-
-Project enquiry links open the Contact page at its form. Footer name links return Home; Back to top stays on the current page. Resume controls throughout the site use the same PDF when supplied.
+Footer name links return Home; Back to top stays on the current page. Resume controls throughout the site use the same PDF when supplied.
 
 The banner types and erases four design roles, holding each completed role for 2.2 seconds. A measured text area prevents layout shifts, with a pause/resume control. Typing pauses off screen and in hidden tabs; reduced-motion preferences and no-JavaScript viewing keep a complete static role.

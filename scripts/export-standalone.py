@@ -15,7 +15,7 @@ def data_url(path):
 
 def export(output):
     output.mkdir(parents=True, exist_ok=True)
-    for name in ('index.html', 'portfolio.html', 'contact.html'):
+    for name in ('index.html', 'portfolio.html'):
         html = (ROOT / name).read_text()
         html = re.sub(r'\s*<link rel="preload" href="assets/fonts/[^"]+"[^>]*>', '', html)
 
@@ -32,7 +32,7 @@ def export(output):
         html = re.sub(r'(<img\b[^>]*\bsrc=")([^"]+)(")',
                       lambda m: m[1] + data_url(ROOT / m[2]) + m[3], html)
         # The project modal loads its image from the inline JSON catalog.
-        html = re.sub(r'("(?:image|originalDesign)"\s*:\s*")([^"\n]+)(")',
+        html = re.sub(r'("(?:image|originalDesign|previewDesign|previewImage)"\s*:\s*")([^"\n]+)(")',
                       lambda m: m[1] + data_url(ROOT / m[2]) + m[3], html)
         html = html.replace('href="assets/images/favicon.svg"',
                             f'href="{data_url(ROOT / "assets/images/favicon.svg")}"')

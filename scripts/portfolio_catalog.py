@@ -2,6 +2,7 @@
 from html import escape
 import json
 import re
+from pathlib import PurePosixPath
 
 STAR = '<svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M40 8v64M8 40h64M17 17l46 46M17 63l46-46" stroke="currentColor" stroke-width="8" stroke-linecap="round"/></svg>'
 
@@ -14,7 +15,7 @@ def device_markup(project, cover_class='catalog-image', cover_alt=''):
     screen = project['deviceScreen']
     return (f'<div class="device-preview-frame">'
             f'<img class="{e(cover_class)}" src="{e(project["image"])}" alt="{e(cover_alt)}" width="1536" height="1024" loading="lazy" decoding="async">'
-            f'<div class="device-scroll-window" aria-hidden="true"><img class="device-scroll-content" src="{e(project["originalDesign"])}" alt="" width="{screen["sourceWidth"]}" height="{screen["sourceHeight"]}" loading="lazy" decoding="async"></div></div>')
+            f'<div class="device-scroll-window" aria-hidden="true"><img class="device-scroll-content" src="{e(project.get("previewDesign", project["originalDesign"]))}" alt="" width="{screen["sourceWidth"]}" height="{screen["sourceHeight"]}" loading="lazy" decoding="async"></div></div>')
 
 def artwork(project):
     brand = escape(project['brand'])
@@ -59,7 +60,7 @@ def render_featured_projects(html, projects, featured_ids):
         if project.get('deviceScreen'):
             art_class = 'portfolio-device-art'
             preview = device_markup(project, 'portfolio-device-cover', project.get('imageAlt', ''))
-            badge = f'<span class="cover-index">{index + 1:02d} / WEBSITE DESIGN</span>'
+            badge = '' if project['id'] == 'easyprops' else f'<span class="cover-index">{index + 1:02d} / WEBSITE DESIGN</span>'
         elif project.get('mobilePresentation'):
             art_class = 'portfolio-app-art'
             preview = (f'<img class="portfolio-app-cover" src="{e(project["image"])}" '
@@ -79,12 +80,36 @@ def render_featured_projects(html, projects, featured_ids):
     return html, featured
 
 
+def portfolio_preview(project, root):
+    def optimized(path):
+        source = PurePosixPath(path)
+        preview = source.with_name(f'{source.stem}-web.webp').as_posix()
+        return preview if (root / preview).is_file() else path
+
+    preview = dict(project)
+    if project.get('image'):
+        preview['image'] = optimized(project['image'])
+    if project.get('originalDesign'):
+        preview['previewDesign'] = optimized(project['originalDesign'])
+    if project.get('mobilePresentation'):
+        presentation = project['mobilePresentation']
+        screens = []
+        for screen in presentation['screens']:
+            if screen.get('enhancedSource'):
+                enhancement = screen['enhancedSource']
+                screen = {**screen, 'enhancedSource': {**enhancement, 'previewImage': optimized(enhancement['image'])}}
+            screens.append(screen)
+        preview['mobilePresentation'] = {**presentation, 'screens': screens}
+    return preview
+
+
 def render_catalog(html, root):
     projects = json.loads((root / 'assets/data/portfolio-projects.json').read_text())
+    projects = [portfolio_preview(project, root) for project in projects]
     ids = [project['id'] for project in projects]
     if len(ids) != len(set(ids)):
         raise ValueError('Project IDs must be unique.')
-    categories = ('Mobile App', 'Website Design', 'Games', 'Logo Design')
+    categories = ('Mobile App', 'Website Design', 'Logo Design', 'Games')
     if any(project['category'] not in categories for project in projects):
         raise ValueError('Unknown portfolio category.')
     filters = ['<button class="portfolio-filter is-selected" type="button" aria-pressed="true" data-category="all">All</button>']
@@ -92,9 +117,26 @@ def render_catalog(html, root):
         label = escape(category, quote=True)
         filters.append(f'<button class="portfolio-filter" type="button" aria-pressed="false" data-category="{label}">{label}</button>')
     cards = []
-    for project in projects:
+    for index, project in enumerate(projects):
         e = lambda key: escape(str(project[key]), quote=True)
+        portfolio_card = project.pop('portfolioCard', None)
+        card_copy = portfolio_card or project
+        title = escape(card_copy['title'])
+        summary = escape(card_copy['summary'])
+        industry = escape(card_copy['industry'])
+        discipline = card_copy['discipline']
+        role = card_copy.get('role') or project.get('role') or project.get('caseStudy', {}).get('role') or project['discipline']
+        extra = f'<div style="margin-top: 10px; color: var(--muted); font-size: var(--text-sm);"><strong>My role</strong> {escape(role)}</div>'
+        search_terms = [card_copy['title'], project['brand'], card_copy['industry'], discipline, card_copy['summary'], role]
+        if portfolio_card:
+            tags = escape(' · '.join(portfolio_card['tags']))
+            extra += f'<div style="margin-top: 6px; color: var(--muted); font-size: 15px; font-weight: 600;">{tags}</div>'
+            search_terms.extend(portfolio_card['tags'])
+        search = escape(' '.join(search_terms).casefold(), quote=True)
         badge = 'Demo concept' if project.get('sample') else escape(project.get('label', project['discipline']))
+        art = artwork(project)
+        if index < 2:
+            art = art.replace('loading="lazy"', 'loading="eager"')
         preview = ''
         details = ''
         artwork_attributes = ''
@@ -102,9 +144,9 @@ def render_catalog(html, root):
             artwork_attributes = f' data-device-project="{e("id")}" aria-hidden="true"'
             preview = f'<button class="project-preview" type="button" data-project="{e("id")}" aria-label="Explore {e("brand")} project">{EXPLORE_ACTION}</button>'
             details = f'<button class="catalog-open" type="button" data-project="{e("id")}" aria-label="Read {e("brand")} project details">{ARROW}</button>'
-        cards.append(f'''<article class="catalog-card reveal" data-category="{e('category')}" data-search="{escape(' '.join(str(project[k]) for k in ('title','brand','industry','discipline','summary')).casefold(), quote=True)}" id="project-{e('id')}">
-          <div class="catalog-art art-{e('art')}"><div class="catalog-artwork"{artwork_attributes}>{artwork(project)}</div><span class="catalog-demo">{badge}</span>{preview}</div>
-          <div class="catalog-meta"><div><p class="catalog-category">{e('industry')} <span> / {e('discipline')}</span></p><h2 tabindex="-1">{e('title')}</h2><p class="catalog-summary">{e('summary')}</p></div>{details}</div>
+        cards.append(f'''<article class="catalog-card reveal" data-category="{e('category')}" data-search="{search}" id="project-{e('id')}">
+          <div class="catalog-art art-{e('art')}"><div class="catalog-artwork"{artwork_attributes}>{art}</div><span class="catalog-demo">{badge}</span>{preview}</div>
+          <div class="catalog-meta"><div><p class="catalog-category">{industry} <span> / {escape(discipline)}</span></p><h2 tabindex="-1">{title}</h2><p class="catalog-summary">{summary}</p>{extra}</div>{details}</div>
         </article>''')
     html = re.sub(r'(<div id="portfolio-filters"[^>]*>).*?(</div>)', lambda m: m[1] + '\n' + '\n'.join(filters) + '\n' + m[2], html, count=1, flags=re.S)
     html = re.sub(r'(<div id="portfolio-grid"[^>]*>).*?(</div>\s*<div id="portfolio-empty")', lambda m: m[1] + '\n' + '\n'.join(cards) + '\n' + m[2], html, count=1, flags=re.S)

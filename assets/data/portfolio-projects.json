@@ -1,26 +1,48 @@
 [
   {
-    "id": "muss-montessori",
-    "brand": "Muss Montessori",
-    "title": "Muss Montessori — A confident first step for parents.",
-    "industry": "Education",
+    "id": "easyprops",
+    "brand": "EasyProps",
+    "title": "EasyProps — A clearer way home.",
+    "portfolioCard": {
+      "industry": "REAL ESTATE",
+      "discipline": "WEBSITE",
+      "title": "EasyProps — A clearer way home.",
+      "summary": "A property platform where a large catalogue becomes a simple, search-first experience with scannable listings and clear property categories.",
+      "role": "UI/UX design + front-end development. Designed in Figma and built the responsive front-end myself.",
+      "tags": [
+        "UI/UX",
+        "Search UX",
+        "Front-end"
+      ]
+    },
+    "caseStudy": {
+      "info": "UI/UX Design + Front-end Development · Website · Figma, HTML, CSS",
+      "challenge": "A large property catalogue felt hard to approach. Visitors needed a quick way to narrow down by location and property type before browsing listings.",
+      "role": "I designed the full experience in Figma and built the responsive front-end in HTML/CSS myself, so the final website matches the design closely.",
+      "decisions": [
+        "Search first: a prominent search module with location and property type sits at the centre of the page.",
+        "Multiple ways to browse: illustrated property categories let visitors start without typing anything.",
+        "Consistent listing cards: the same structure on every card makes properties easy to compare."
+      ]
+    },
+    "industry": "Real Estate",
     "discipline": "Website design",
-    "summary": "A warm school website that pairs playful character with clear information for families.",
-    "idea": "Help families get a feel for the school, understand its educational approach, and find the next step towards a visit or admission.",
-    "direction": "Blue accents, open layouts, playful illustrations, and children’s photography set an approachable tone. Programme navigation and prominent tour and enrolment actions keep useful information close.",
-    "outcome": "An approachable school identity, clear parent navigation, and visible admission actions.",
+    "summary": "A property-discovery interface built around useful search, scannable listings, and an easier first step.",
+    "idea": "Make a large property offering easier to approach by putting location, property type, and search at the centre of the experience.",
+    "direction": "Indigo navigation anchors the page while a prominent search module, illustrated property categories, and consistent listing cards give visitors several clear ways to browse.",
+    "outcome": "Search clarity, comparable property information, and organised listing discovery.",
     "scope": [
       "Website UI Design",
-      "Information Hierarchy",
-      "Education Website"
+      "Property Search",
+      "Listing Design"
     ],
     "sample": false,
     "label": "Website design",
     "art": "devices",
     "category": "Website Design",
     "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "Muss Montessori website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/muss-montessori-original.jpg",
+    "imageAlt": "EasyProps website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/easyprops-original.jpg",
     "deviceScreen": {
       "referenceWidth": 1536,
       "referenceHeight": 1024,
@@ -42,14 +64,140 @@
           710
         ]
       ],
-      "sourceWidth": 1248,
-      "sourceHeight": 6918
+      "sourceWidth": 936,
+      "sourceHeight": 7906
+    },
+    "website": "https://www.easyprops.com/"
+  },
+  {
+    "id": "pwr",
+    "brand": "PWR",
+    "title": "PWR — Your next step, in focus.",
+    "portfolioCard": {
+      "industry": "RECRUITMENT",
+      "discipline": "MOBILE APP",
+      "title": "PWR — Your next step, in focus.",
+      "summary": "A multi-stage recruitment app that makes application progress, training tasks, achievements and next actions easy to follow.",
+      "role": "App UI design in Figma: journey start, candidate progress, leaderboard and training screens in one consistent visual system.",
+      "tags": [
+        "Complex Flows",
+        "Progress Dashboard",
+        "Gamification"
+      ]
+    },
+    "caseStudy": {
+      "info": "UI Design · Mobile App · Figma",
+      "challenge": "Recruitment and verification has many stages. Candidates easily lose track of where they are and what they need to do next.",
+      "role": "I designed the app UI in Figma: onboarding, candidate progress, leaderboard and training screens, all in one consistent visual system.",
+      "decisions": [
+        "Circular progress overview: shows the whole journey and the current stage at a glance.",
+        "Clear next actions: tasks that need attention are highlighted so candidates always know their next step.",
+        "Achievements and leaderboard: keep candidates motivated through a long process."
+      ]
+    },
+    "industry": "Recruitment & Training",
+    "discipline": "Mobile app design",
+    "summary": "A recruitment and verification portal that makes application stages, training progress, and achievement systems visible.",
+    "idea": "Help candidates understand a multi-stage recruitment journey and recognise the tasks that need their attention next.",
+    "direction": "Dark panels, bright green progress indicators, a circular journey overview, and achievement cards give a complex process a consistent visual hierarchy.",
+    "outcome": "Application progress, next-step visibility, and training navigation.",
+    "scope": [
+      "Candidate Journey",
+      "Progress Dashboards",
+      "Training Experience"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/pwr-cover.png",
+    "imageAlt": "PWR app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/pwr-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Powerbak.png",
+      "sourceWidth": 1865,
+      "sourceHeight": 1884,
+      "sourceSha256": "34838995806784db3d4a79f71ae62df6c8f773ef7dadf97213451b69dcb04612",
+      "device": "phone",
+      "background": "#e4eee7",
+      "ink": "#285040",
+      "headline": "Your next step. In focus.",
+      "index": 10,
+      "coverScreens": [
+        0,
+        1,
+        2
+      ],
+      "screens": [
+        {
+          "label": "Start the journey",
+          "rect": [
+            100,
+            100,
+            390,
+            844
+          ],
+          "viewportHeight": 844
+        },
+        {
+          "label": "Candidate progress",
+          "rect": [
+            535,
+            100,
+            375,
+            1684
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Leaderboard",
+          "rect": [
+            955,
+            100,
+            390,
+            1238
+          ],
+          "viewportHeight": 844
+        },
+        {
+          "label": "Training and challenges",
+          "rect": [
+            1390,
+            100,
+            375,
+            1002
+          ],
+          "viewportHeight": 812
+        }
+      ]
     }
   },
   {
     "id": "mitgo",
     "brand": "MitGo",
-    "title": "MitGo — Shared journeys. Open roads.",
+    "title": "MitGo — Shared journeys, open roads.",
+    "portfolioCard": {
+      "industry": "SHARED MOBILITY",
+      "discipline": "MOBILE APP",
+      "title": "MitGo — Shared journeys, open roads.",
+      "summary": "A ride-sharing app with two sides in one product: passengers finding rides and drivers offering seats on planned routes.",
+      "role": "App UI design in Figma: welcome, ride search and offered-ride management screens for passengers and drivers.",
+      "tags": [
+        "Two-sided App",
+        "Route Search",
+        "Booking Requests"
+      ]
+    },
+    "caseStudy": {
+      "info": "UI Design · Mobile App · Figma",
+      "challenge": "One app serves two different users: passengers looking for a ride and drivers offering seats. Both needed to feel clear without confusing each other.",
+      "role": "I designed the app UI in Figma: welcome, passenger ride search, driver ride publishing and booking-request screens.",
+      "decisions": [
+        "Distinct passenger and driver flows: each side has its own clear screens and actions.",
+        "Route-first inputs: from, to and date are the first thing users see when searching or offering a ride.",
+        "Visible booking requests: drivers can see and manage requests on their offered rides in one place."
+      ]
+    },
     "industry": "Shared Mobility",
     "discipline": "Mobile app design",
     "summary": "A shared-ride experience with distinct passenger and driver views, route discovery, and a visible booking-request overview.",
@@ -66,7 +214,7 @@
     "art": "mobile",
     "category": "Mobile App",
     "image": "assets/images/projects/mobile/mitgo-cover.png",
-    "imageAlt": "MitGo original app screens presented in graphite smartphone frames.",
+    "imageAlt": "MitGo app screens presented in graphite smartphone frames.",
     "originalDesign": "assets/images/projects/mobile/mitgo-original.png",
     "mobilePresentation": {
       "sourceFile": "MitGo.png",
@@ -118,14 +266,1530 @@
     }
   },
   {
+    "id": "devstree",
+    "brand": "DevsTree",
+    "title": "DevsTree — Technology, made approachable.",
+    "role": "Led the website rebrand: UI/UX design and front-end development, from layout and service structure to the live build.",
+    "portfolioCard": {
+      "industry": "IT SERVICES",
+      "discipline": "WEBSITE",
+      "title": "DevsTree — Technology, made approachable.",
+      "summary": "A company website that brings a broad technology offering into one clear, confident brand story with an easy route to the work and to contact.",
+      "tags": [
+        "Rebrand",
+        "Service Pages",
+        "Front-end"
+      ]
+    },
+    "industry": "Technology & IT Services",
+    "discipline": "Website design",
+    "summary": "A technology-services website that brings a broad offering into one clear, confident brand story.",
+    "idea": "Help prospective partners understand the company’s technology offering and find a clear route to exploring the work or starting a conversation.",
+    "direction": "A sculptural robotic-hand hero establishes the technology theme. A restrained red accent, floating navigation, and a visible process section create structure around a broad service offering.",
+    "outcome": "Brand presence, service discovery, and a clear first point of contact.",
+    "scope": [
+      "Website UI Design",
+      "Service Presentation",
+      "Visual Hierarchy"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "DevsTree website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/devstree-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 6011
+    },
+    "website": "https://www.devstree.com/"
+  },
+  {
+    "id": "homeworth",
+    "brand": "HomeWorth",
+    "title": "HomeWorth — Property cases. Clearly in view.",
+    "portfolioCard": {
+      "industry": "PROPERTY OPERATIONS",
+      "discipline": "TABLET APP",
+      "title": "HomeWorth — Property cases, clearly in view.",
+      "summary": "A tablet workspace that helps property teams scan a busy workload, spot overdue cases and open the next task quickly.",
+      "role": "Tablet app UI design in Figma: launch screen and a case workspace with workload counters, search and colour-coded status cards.",
+      "tags": [
+        "B2B SaaS",
+        "Status Hierarchy",
+        "Tablet UI"
+      ]
+    },
+    "industry": "Property Operations",
+    "discipline": "Tablet app design",
+    "summary": "A tablet-oriented property workspace for finding cases, monitoring submission stages, and opening the next operational task.",
+    "idea": "Help a property team scan a busy workload and distinguish today’s work, overdue items, and cases that need further attention.",
+    "direction": "A blue-and-white interface, grouped workload counters, familiar search, and colour-coded status cards organise a dense operational view.",
+    "outcome": "Workload visibility, case status scanning, and clear next actions.",
+    "scope": [
+      "Tablet Workspace",
+      "Case Management",
+      "Status Hierarchy"
+    ],
+    "sample": false,
+    "label": "Tablet app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/homeworth-cover.png",
+    "imageAlt": "HomeWorth app screens presented in tablet frames.",
+    "originalDesign": "assets/images/projects/mobile/homeworth-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Home Worth.png",
+      "sourceWidth": 2660,
+      "sourceHeight": 1464,
+      "sourceSha256": "bd1210c215510becabd8713e3f36c56299901efee159113fd63b4ba8fd3970af",
+      "device": "tablet",
+      "background": "#e3edf5",
+      "ink": "#164663",
+      "headline": "Property cases. Clearly in view.",
+      "index": 5,
+      "coverScreens": [
+        0,
+        1
+      ],
+      "screens": [
+        {
+          "label": "HomeWorth launch",
+          "rect": [
+            100,
+            100,
+            1180,
+            820
+          ],
+          "viewportHeight": 820
+        },
+        {
+          "label": "Property case workspace",
+          "rect": [
+            1380,
+            100,
+            1180,
+            1264
+          ],
+          "viewportHeight": 820
+        }
+      ]
+    }
+  },
+  {
+    "id": "trustvault",
+    "brand": "Trustvault",
+    "title": "Trustvault — Your assets. A clearer outlook.",
+    "portfolioCard": {
+      "industry": "FINTECH",
+      "discipline": "MOBILE APP",
+      "title": "Trustvault — Your assets, a clearer outlook.",
+      "summary": "A digital-asset wallet that gives a technical product a clear starting point, easy-to-scan token balances and organised settings.",
+      "role": "App UI design in Figma: wallet selection, token overview and wallet settings screens.",
+      "tags": [
+        "Fintech",
+        "Data Clarity",
+        "Dark UI"
+      ]
+    },
+    "industry": "Digital Assets & Wallets",
+    "discipline": "Mobile app design",
+    "summary": "A digital-asset wallet interface with visible wallet options, token balances, and grouped account settings.",
+    "idea": "Give a technically dense product a clear starting point and an organised way to browse assets and manage account preferences.",
+    "direction": "Black surfaces, sharp lime accents, and carefully grouped token rows create a focused interface with clear primary actions.",
+    "outcome": "Wallet-option clarity, asset scanning, and organised settings.",
+    "scope": [
+      "Wallet Onboarding",
+      "Token Dashboard",
+      "Account Settings"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/trustvault-cover.png",
+    "imageAlt": "Trustvault app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/trustvault-original.png",
+    "mobilePresentation": {
+      "sourceFile": "trustvault.png",
+      "sourceWidth": 1461,
+      "sourceHeight": 1026,
+      "sourceSha256": "8e8a62a1269a14b9417d1780298eb6a3644c30437a8134c5437b358e4100644b",
+      "device": "phone",
+      "background": "#edf0da",
+      "ink": "#465125",
+      "headline": "Your assets. A clearer outlook.",
+      "index": 12,
+      "coverScreens": [
+        0,
+        1,
+        2
+      ],
+      "screens": [
+        {
+          "label": "Choose a wallet",
+          "rect": [
+            100,
+            114,
+            375,
+            812
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Token overview",
+          "rect": [
+            543,
+            100,
+            375,
+            826
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Wallet settings",
+          "rect": [
+            987,
+            107,
+            374,
+            812
+          ],
+          "viewportHeight": 809
+        }
+      ]
+    }
+  },
+  {
+    "id": "salam-chat",
+    "brand": "Salam Chat",
+    "title": "Salam Chat — One community. More possibilities.",
+    "portfolioCard": {
+      "industry": "COMMUNITY & COMMERCE",
+      "discipline": "MOBILE APP",
+      "title": "Salam Chat — One community, more possibilities.",
+      "summary": "A multi-feature app that brings a social feed, marketplace, wallet and creator profile together under one clear structure.",
+      "role": "App UI design in Figma: community feed, marketplace, wallet overview and creator profile with consistent navigation.",
+      "tags": [
+        "Multi-feature App",
+        "Marketplace",
+        "Navigation"
+      ]
+    },
+    "industry": "Social Commerce",
+    "discipline": "Mobile app design",
+    "summary": "A community-focused interface connecting a social feed, marketplace browsing, a wallet overview, and a creator profile.",
+    "idea": "Give several everyday product areas a recognisable shared structure while keeping each screen’s most useful actions easy to find.",
+    "direction": "Soft green surfaces, distinct card groups, large imagery, and consistent navigation connect social expression with commerce and account information.",
+    "outcome": "A coherent multi-feature experience across community, shopping, wallet, and profile screens.",
+    "scope": [
+      "Community Feed",
+      "Marketplace UI",
+      "Wallet & Profile"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/salam-chat-cover.png",
+    "imageAlt": "Salam Chat app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/salam-chat-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Salam Chat.png",
+      "sourceWidth": 1853,
+      "sourceHeight": 2043,
+      "sourceSha256": "cf8c17115debf2565e626145d176f50007506f7a706786dd3c137bd30560aeb0",
+      "device": "phone",
+      "background": "#e5f0e5",
+      "ink": "#315a38",
+      "headline": "One community. More possibilities.",
+      "index": 11,
+      "coverScreens": [
+        0,
+        2,
+        3
+      ],
+      "screens": [
+        {
+          "label": "Community feed",
+          "rect": [
+            100,
+            100,
+            375,
+            1843
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Explore the marketplace",
+          "rect": [
+            526,
+            100,
+            375,
+            1014
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Wallet overview",
+          "rect": [
+            952,
+            100,
+            375,
+            1092
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Creator profile",
+          "rect": [
+            1378,
+            100,
+            375,
+            954
+          ],
+          "viewportHeight": 812
+        }
+      ]
+    }
+  },
+  {
+    "id": "mississauga-convention-centre",
+    "brand": "Mississauga Convention Centre",
+    "title": "Mississauga Convention Centre — An invitation to celebrate.",
+    "role": "UI design + front-end development. Designed the premium look and built the responsive website.",
+    "portfolioCard": {
+      "industry": "HOSPITALITY",
+      "discipline": "WEBSITE",
+      "title": "Mississauga Convention Centre — An invitation to celebrate.",
+      "summary": "A premium venue website that balances event atmosphere with practical venue details and a clear path to an enquiry.",
+      "tags": [
+        "Hospitality",
+        "Visual Storytelling",
+        "Front-end"
+      ]
+    },
+    "industry": "Events & Hospitality",
+    "discipline": "Website design",
+    "summary": "An elegant venue website that turns atmosphere, space, and practical details into a considered introduction.",
+    "idea": "Help visitors picture an event at the venue while giving them useful information and an obvious way to explore further.",
+    "direction": "Large event photography, generous serif typography, warm ivory, and muted gold create a premium tone. Event navigation and structured venue facts balance emotion with practical information.",
+    "outcome": "Atmosphere, venue discovery, and a clear route towards an event enquiry.",
+    "scope": [
+      "Website UI Design",
+      "Hospitality Design",
+      "Visual Storytelling"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "Mississauga Convention Centre website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/mississauga-convention-centre-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 7719
+    },
+    "website": "https://mississaugaconvention.com/"
+  },
+  {
+    "id": "klerdy",
+    "brand": "Klerdy",
+    "title": "Klerdy — Market signals. A clearer view.",
+    "portfolioCard": {
+      "industry": "PREDICTION MARKETS",
+      "discipline": "MOBILE APP",
+      "title": "Klerdy — Market signals, a clearer view.",
+      "summary": "A prediction-market app that makes dense market data easy to browse, with clear probability displays and a global leaderboard.",
+      "role": "App UI design in Figma: welcome, market browsing with probability visuals, and global leaderboard screens.",
+      "tags": [
+        "Data Visualisation",
+        "Fintech",
+        "Leaderboards"
+      ]
+    },
+    "industry": "Prediction Markets",
+    "discipline": "Mobile app design",
+    "summary": "A prediction-market interface that brings market browsing, probability displays, and a visible leaderboard into one dark visual system.",
+    "idea": "Give a dense market experience a clear hierarchy so people can distinguish categories, compare displayed probabilities, and explore rankings.",
+    "direction": "Electric green highlights, compact market cards, contrasting probability graphics, and a character-led introduction create a distinctive product language.",
+    "outcome": "Market scanning, probability hierarchy, and leaderboard presentation.",
+    "scope": [
+      "Market Browsing",
+      "Data Visualisation",
+      "Leaderboards"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/klerdy-cover.png",
+    "imageAlt": "Klerdy app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/klerdy-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Klerdy.png",
+      "sourceWidth": 1439,
+      "sourceHeight": 1450,
+      "sourceSha256": "b7bf2eb7b719250317ab669eb9330c41c10f983c5aa266daa9017efb7ceb6c03",
+      "device": "phone",
+      "background": "#e2eee3",
+      "ink": "#244d32",
+      "headline": "Market signals. A clearer view.",
+      "index": 7,
+      "coverScreens": [
+        0,
+        1,
+        2
+      ],
+      "screens": [
+        {
+          "label": "Welcome to Klerdy",
+          "rect": [
+            100,
+            100,
+            375,
+            812
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Browse markets",
+          "rect": [
+            532,
+            100,
+            375,
+            1250
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Global leaderboard",
+          "rect": [
+            964,
+            100,
+            375,
+            1109
+          ],
+          "viewportHeight": 812
+        }
+      ]
+    }
+  },
+  {
+    "id": "box-booking",
+    "brand": "Box Booking",
+    "title": "Box Booking — More play. Less planning.",
+    "portfolioCard": {
+      "industry": "SPORTS & RECREATION",
+      "discipline": "MOBILE APP",
+      "title": "Box Booking — More play, less planning.",
+      "summary": "A venue-booking app that helps players find nearby grounds, compare rates and understand exactly what they've booked.",
+      "role": "App UI design in Figma: venue discovery, arena details and a ticket-style booking confirmation.",
+      "tags": [
+        "Booking Flow",
+        "Discovery",
+        "Confirmation UX"
+      ]
+    },
+    "industry": "Sports & Recreation",
+    "discipline": "Mobile app design",
+    "summary": "A venue-booking experience that connects nearby sports grounds, transparent rates, and a clear booking confirmation.",
+    "idea": "Help players find a suitable venue, compare the available spaces, and understand exactly what they have booked.",
+    "direction": "A dark interface, vivid lime actions, venue photography, and a ticket-style confirmation connect discovery with a recognisable booking flow.",
+    "outcome": "Venue discovery, rate comparison, and a clear booking receipt.",
+    "scope": [
+      "Venue Discovery",
+      "Booking Flow",
+      "Confirmation Design"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/box-booking-cover.png",
+    "imageAlt": "Box Booking app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/box-booking-original.png",
+    "mobilePresentation": {
+      "sourceFile": "BoxBookiing.png",
+      "sourceWidth": 1433,
+      "sourceHeight": 1367,
+      "sourceSha256": "1341482e7c8372033b32c474fed9dc3300f86bd5ae7a7a08232e77d62c3e46d9",
+      "device": "phone",
+      "background": "#e9f0de",
+      "ink": "#263c20",
+      "headline": "More play. Less planning.",
+      "index": 1,
+      "coverScreens": [
+        0,
+        1,
+        2
+      ],
+      "screens": [
+        {
+          "label": "Find a venue",
+          "rect": [
+            100,
+            100,
+            375,
+            1035
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Explore the arena",
+          "rect": [
+            529,
+            100,
+            375,
+            1167
+          ],
+          "previewOmittedRows": [720, 824],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Booking confirmation",
+          "rect": [
+            958,
+            100,
+            375,
+            812
+          ],
+          "viewportHeight": 812
+        }
+      ]
+    }
+  },
+  {
+    "id": "mint-and-oak",
+    "brand": "Mint & Oak",
+    "title": "Mint & Oak — Everyday essentials. A little personality.",
+    "role": "UI design in Figma: storefront layout, product discovery and art direction.",
+    "portfolioCard": {
+      "industry": "ECOMMERCE & FASHION",
+      "discipline": "WEBSITE",
+      "title": "Mint & Oak — Everyday essentials. A little personality.",
+      "summary": "An expressive online store where product photography, category navigation and brand storytelling work together.",
+      "tags": [
+        "eCommerce UI",
+        "Product Discovery",
+        "Figma"
+      ]
+    },
+    "industry": "E-commerce & Fashion",
+    "discipline": "Website design",
+    "summary": "An expressive storefront where product photography, category navigation, and brand storytelling work together.",
+    "idea": "Give everyday products a distinctive brand presence while keeping the path into browsing and shopping easy to recognise.",
+    "direction": "A moody photographic hero pairs bold product messaging with green accents. Clear product categories, a visible shop action, and a lighter brand-story section balance atmosphere with usability.",
+    "outcome": "Product discovery, editorial brand character, and a clear invitation to shop.",
+    "scope": [
+      "E-commerce UI Design",
+      "Product Discovery",
+      "Art Direction"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "Mint & Oak website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/mint-and-oak-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 5987
+    }
+  },
+  {
+    "id": "muss-montessori",
+    "brand": "Muss Montessori",
+    "title": "Muss Montessori — A confident first step for parents.",
+    "role": "UI design + front-end development. Designed the parent journey and built the responsive website.",
+    "portfolioCard": {
+      "industry": "EDUCATION",
+      "discipline": "WEBSITE",
+      "title": "Muss Montessori — A confident first step for parents.",
+      "summary": "A warm school website that helps parents understand the school's approach and find the next step towards a visit or admission.",
+      "tags": [
+        "Education",
+        "Information Hierarchy",
+        "Front-end"
+      ]
+    },
+    "industry": "Education",
+    "discipline": "Website design",
+    "summary": "A warm school website that pairs playful character with clear information for families.",
+    "idea": "Help families get a feel for the school, understand its educational approach, and find the next step towards a visit or admission.",
+    "direction": "Blue accents, open layouts, playful illustrations, and children’s photography set an approachable tone. Programme navigation and prominent tour and enrolment actions keep useful information close.",
+    "outcome": "An approachable school identity, clear parent navigation, and visible admission actions.",
+    "scope": [
+      "Website UI Design",
+      "Information Hierarchy",
+      "Education Website"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "Muss Montessori website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/muss-montessori-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 6918
+    }
+  },
+  {
+    "id": "bucket",
+    "brand": "Bucket",
+    "title": "Bucket — Good places. Great plans.",
+    "portfolioCard": {
+      "industry": "TRAVEL & DISCOVERY",
+      "discipline": "MOBILE APP",
+      "title": "Bucket — Good places, great plans.",
+      "summary": "A place-saving app that turns scattered recommendations into organised collections to explore and share with friends.",
+      "role": "App UI design in Figma: welcome, saved collections with nearby places, and place detail screens.",
+      "tags": [
+        "Collections",
+        "Discovery",
+        "Content Organisation"
+      ]
+    },
+    "industry": "Travel & Local Discovery",
+    "discipline": "Mobile app design",
+    "summary": "A place-saving app for collecting discoveries, organising personal buckets, and sharing plans with friends.",
+    "idea": "Turn scattered recommendations into useful collections that people can return to when they are ready to explore.",
+    "direction": "Warm cream surfaces, bright location markers, editorial photography, and clear visit states make discovery feel inviting and organised.",
+    "outcome": "Saved-place organisation, nearby discovery, and useful place details.",
+    "scope": [
+      "Place Discovery",
+      "Saved Collections",
+      "Place Details"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/bucket-cover.png",
+    "imageAlt": "Bucket app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/bucket-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Bucket List App.png",
+      "sourceWidth": 1584,
+      "sourceHeight": 1493,
+      "sourceSha256": "fd77e4df246343cb15216ee97567452f41c2f16ebc4e8816bbd5ee64a993de48",
+      "device": "phone",
+      "background": "#f8e9df",
+      "ink": "#8b3e27",
+      "headline": "Good places. Great plans.",
+      "index": 2,
+      "coverScreens": [
+        0,
+        1,
+        2
+      ],
+      "screens": [
+        {
+          "label": "Welcome to Bucket",
+          "rect": [
+            100,
+            104,
+            402,
+            874
+          ],
+          "viewportHeight": 870
+        },
+        {
+          "label": "Collections and nearby places",
+          "rect": [
+            591,
+            100,
+            402,
+            1293
+          ],
+          "viewportHeight": 870
+        },
+        {
+          "label": "Place details",
+          "rect": [
+            1082,
+            104,
+            402,
+            920
+          ],
+          "viewportHeight": 870
+        }
+      ]
+    }
+  },
+  {
+    "id": "klub",
+    "brand": "Klub",
+    "title": "Klub — Find the night. Bring your people.",
+    "portfolioCard": {
+      "industry": "NIGHTLIFE",
+      "discipline": "MOBILE APP",
+      "title": "Klub — Find the night, bring your people.",
+      "summary": "A nightlife-booking app that takes a group from finding a venue to inviting friends and confirming the plan.",
+      "role": "App UI design in Figma: start screen, map-led venue search, friend invitations and invitation confirmation.",
+      "tags": [
+        "Group Booking",
+        "Maps",
+        "User Journey"
+      ]
+    },
+    "industry": "Nightlife & Events",
+    "discipline": "Mobile app design",
+    "summary": "A nightlife-booking journey that connects venue discovery, guest invitations, and a clear invitation confirmation.",
+    "idea": "Help a group move from choosing a place to inviting friends and understanding the next booking step.",
+    "direction": "Immersive nightlife photography, a dark map, and red-to-violet actions connect the atmosphere of an evening out with a practical group flow.",
+    "outcome": "Map-led discovery, guest selection, and invitation confirmation.",
+    "scope": [
+      "Venue Maps",
+      "Guest Invitations",
+      "Booking Journey"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/klub-cover.png",
+    "imageAlt": "Klub app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/klub-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Klub.png",
+      "sourceWidth": 1862,
+      "sourceHeight": 1012,
+      "sourceSha256": "a942abf4261d83d16ad567513253f46d8158823d7884e8d135a415eb40950bb4",
+      "device": "phone",
+      "background": "#eee4f0",
+      "ink": "#54345c",
+      "headline": "Find the night. Bring your people.",
+      "index": 8,
+      "coverScreens": [
+        0,
+        1,
+        3
+      ],
+      "screens": [
+        {
+          "label": "Start a night out",
+          "rect": [
+            100,
+            100,
+            375,
+            812
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Find a venue",
+          "rect": [
+            529,
+            100,
+            375,
+            812
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Invite friends",
+          "rect": [
+            958,
+            100,
+            375,
+            811
+          ],
+          "viewportHeight": 811
+        },
+        {
+          "label": "Invitations sent",
+          "rect": [
+            1387,
+            100,
+            375,
+            812
+          ],
+          "viewportHeight": 812
+        }
+      ]
+    }
+  },
+  {
+    "id": "yomo",
+    "brand": "Yomo",
+    "title": "Yomo — Stay connected. Stay in control.",
+    "portfolioCard": {
+      "industry": "TELECOM",
+      "discipline": "MOBILE APP",
+      "title": "Yomo — Stay connected, stay in control.",
+      "summary": "A telecom self-service app that makes balances, bundle usage and recharge options quick to check.",
+      "role": "App UI design in Figma: sign-in, balance dashboard with quick actions, and bundle usage history screens.",
+      "tags": [
+        "Self-service",
+        "Dashboard",
+        "Account UX"
+      ]
+    },
+    "industry": "Telecom & Self Service",
+    "discipline": "Mobile app design",
+    "summary": "A telecom self-service experience for signing in, reviewing balances, and understanding bundle usage and history.",
+    "idea": "Make essential mobile-account information easy to scan and give people clear routes to recharge, review, and manage a plan.",
+    "direction": "Dark surfaces, green account highlights, separated balance cards, and a clear usage graphic organise practical everyday account tasks.",
+    "outcome": "Balance visibility, bundle usage, and straightforward recharge navigation.",
+    "scope": [
+      "Account Access",
+      "Balance Dashboard",
+      "Bundle Management"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/yomo-cover.png",
+    "imageAlt": "Yomo app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/yomo-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Yomo.png",
+      "sourceWidth": 1429,
+      "sourceHeight": 1455,
+      "sourceSha256": "1c728bcdc9e894eed674ea92dad5c300518bc925732c0275353ee7a69ddab1b0",
+      "device": "phone",
+      "background": "#e8eee0",
+      "ink": "#36552d",
+      "headline": "Stay connected. Stay in control.",
+      "index": 13,
+      "coverScreens": [
+        0,
+        1,
+        2
+      ],
+      "screens": [
+        {
+          "label": "Sign in to Yomo",
+          "rect": [
+            100,
+            100,
+            375,
+            820
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Balances and quick actions",
+          "rect": [
+            527,
+            100,
+            375,
+            1255
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Bundle usage and history",
+          "rect": [
+            954,
+            100,
+            375,
+            942
+          ],
+          "viewportHeight": 812
+        }
+      ]
+    }
+  },
+  {
+    "id": "hello-date",
+    "brand": "hello.date",
+    "title": "hello.date — A first hello. A new possibility.",
+    "portfolioCard": {
+      "industry": "DATING",
+      "discipline": "MOBILE APP",
+      "title": "hello.date — A first hello, a new possibility.",
+      "summary": "A dating app that moves people from a first impression to a connection, with clear control over their preferences.",
+      "role": "App UI design in Figma: welcome, profile discovery and preferences and settings screens.",
+      "tags": [
+        "Social",
+        "Profile Discovery",
+        "Settings UX"
+      ]
+    },
+    "industry": "Dating & Social Discovery",
+    "discipline": "Mobile app design",
+    "summary": "A dating interface that combines profile discovery, expressive interaction controls, and clearly grouped account preferences.",
+    "idea": "Make the transition from a first impression to a possible connection clear, while giving people visible control over their preferences.",
+    "direction": "Dark surfaces, vivid pink accents, immersive profile photography, and distinct settings groups balance personality with interface structure.",
+    "outcome": "Profile discovery, recognisable connection actions, and clear preference controls.",
+    "scope": [
+      "Onboarding",
+      "Profile Discovery",
+      "Account Preferences"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/hello-date-cover.png",
+    "imageAlt": "hello.date app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/hello-date-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Hello.Date.png",
+      "sourceWidth": 1425,
+      "sourceHeight": 2665,
+      "sourceSha256": "2a3ddaada5394cbf3daa400b262b8fc8272d0e90d22cfb3e016f35063e3eca39",
+      "device": "phone",
+      "background": "#f6e2eb",
+      "ink": "#7d2349",
+      "headline": "A first hello. A new possibility.",
+      "index": 4,
+      "coverScreens": [
+        0,
+        1,
+        2
+      ],
+      "screens": [
+        {
+          "label": "A first hello",
+          "rect": [
+            100,
+            100,
+            375,
+            812
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Discover profiles",
+          "rect": [
+            524,
+            100,
+            375,
+            812
+          ],
+          "viewportHeight": 812
+        },
+        {
+          "label": "Preferences and settings",
+          "rect": [
+            950,
+            100,
+            375,
+            2465
+          ],
+          "viewportHeight": 812
+        }
+      ]
+    }
+  },
+  {
+    "id": "famlee",
+    "brand": "Famlee",
+    "title": "Famlee — Little moments. Kept close.",
+    "portfolioCard": {
+      "industry": "SOCIAL & MEMORIES",
+      "discipline": "MOBILE APP",
+      "title": "Famlee — Little moments, kept close.",
+      "summary": "A photo-led social app for browsing family memories by date and opening the story behind each moment.",
+      "role": "App UI design in Figma: memory timeline and shared-moment post screens.",
+      "tags": [
+        "Timeline",
+        "Photo Stories",
+        "Social"
+      ]
+    },
+    "industry": "Social & Shared Memories",
+    "discipline": "Mobile app design",
+    "summary": "A photo-led social experience for browsing memories by date and opening the stories behind a shared moment.",
+    "idea": "Give personal photos and their context a clear home, with an easy route from a dated memory to its full post.",
+    "direction": "A calm off-white canvas, bold pink creation controls, a date-based timeline, and large photographs keep people and their memories at the centre.",
+    "outcome": "A visible memory timeline, expressive photo browsing, and focused post details.",
+    "scope": [
+      "Memory Timeline",
+      "Photo Stories",
+      "Social Interactions"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/famlee-cover.png",
+    "imageAlt": "Famlee app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/famlee-original.png",
+    "mobilePresentation": {
+      "sourceFile": "famlee.png",
+      "sourceWidth": 1031,
+      "sourceHeight": 1044,
+      "sourceSha256": "1773f645d3e3c5ea7eac7ab85bbf2704887d182a15010cbc34a5c1b8a88b2bd8",
+      "device": "phone",
+      "background": "#f4e6ec",
+      "ink": "#7c334d",
+      "headline": "Little moments. Kept close.",
+      "index": 3,
+      "coverScreens": [
+        0,
+        1
+      ],
+      "screens": [
+        {
+          "label": "Memory timeline",
+          "rect": [
+            100,
+            100,
+            390,
+            844
+          ],
+          "viewportHeight": 844
+        },
+        {
+          "label": "A shared moment",
+          "rect": [
+            541,
+            100,
+            390,
+            844
+          ],
+          "viewportHeight": 844
+        }
+      ]
+    }
+  },
+  {
+    "id": "hyppe",
+    "brand": "Hyppe",
+    "title": "Hyppe — Great brands. The right creators.",
+    "portfolioCard": {
+      "industry": "CREATOR MARKETPLACE",
+      "discipline": "MOBILE APP",
+      "title": "Hyppe — Great brands, the right creators.",
+      "summary": "A creator-collaboration app for discovering brand campaigns, browsing opportunities and exploring model bookings.",
+      "role": "App UI design in Figma: creator introduction, opportunity discovery and model booking screens.",
+      "tags": [
+        "Marketplace",
+        "Campaign Discovery",
+        "Editorial UI"
+      ]
+    },
+    "industry": "Creator Economy",
+    "discipline": "Mobile app design",
+    "summary": "A creator-collaboration interface for discovering campaigns, browsing opportunities, and exploring model bookings.",
+    "idea": "Make varied brand opportunities easier to browse and give creators a clear way to recognise relevant collaborations.",
+    "direction": "Charcoal surfaces, warm gold accents, generous editorial type, and image-led campaign cards give the marketplace a considered visual identity.",
+    "outcome": "Opportunity discovery, campaign categories, and model-booking presentation.",
+    "scope": [
+      "Creator Marketplace",
+      "Campaign Discovery",
+      "Booking Categories"
+    ],
+    "sample": false,
+    "label": "Mobile app UI",
+    "art": "mobile",
+    "category": "Mobile App",
+    "image": "assets/images/projects/mobile/hyppe-cover.png",
+    "imageAlt": "Hyppe app screens presented in graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/mobile/hyppe-original.png",
+    "mobilePresentation": {
+      "sourceFile": "Hyppe.png",
+      "sourceWidth": 1604,
+      "sourceHeight": 1126,
+      "sourceSha256": "a35b188049443e9c1761e0c3771ffb643d8556e078c5832d05fcbec217b60e3a",
+      "device": "phone",
+      "background": "#f1e8d6",
+      "ink": "#725321",
+      "headline": "Great brands. The right creators.",
+      "index": 6,
+      "coverScreens": [
+        0,
+        1,
+        2
+      ],
+      "screens": [
+        {
+          "label": "Creator introduction",
+          "rect": [
+            100,
+            100,
+            428,
+            926
+          ],
+          "viewportHeight": 926
+        },
+        {
+          "label": "Discover opportunities",
+          "rect": [
+            588,
+            100,
+            428,
+            926
+          ],
+          "viewportHeight": 926
+        },
+        {
+          "label": "Model bookings",
+          "rect": [
+            1076,
+            100,
+            428,
+            926
+          ],
+          "viewportHeight": 926
+        }
+      ]
+    }
+  },
+  {
+    "id": "hypp",
+    "brand": "HYYPP",
+    "title": "HYYPP — Where brands meet their next collaborators.",
+    "role": "UI design in Figma: landing page layout, visual direction and product storytelling.",
+    "portfolioCard": {
+      "industry": "CREATOR ECONOMY",
+      "discipline": "WEBSITE",
+      "title": "HYYPP — Where brands meet their next collaborators.",
+      "summary": "An influencer-platform landing page that explains the brand-creator connection quickly and gives visitors a clear route to the app.",
+      "tags": [
+        "Landing Page",
+        "Visual Direction",
+        "Figma"
+      ]
+    },
+    "industry": "Creator Economy",
+    "discipline": "Website design",
+    "summary": "A distinctive influencer-platform landing page that introduces the proposition with clarity and energy.",
+    "idea": "Explain the connection between brands and creators quickly, then give visitors a clear route to exploring collaboration or the app.",
+    "direction": "A dark canvas and gold type create a distinctive identity. Product imagery, social-platform cues, app-store links, and a strong opening proposition introduce the platform without a dense interface.",
+    "outcome": "Proposition clarity, creator-brand positioning, and an engaging product introduction.",
+    "scope": [
+      "Landing Page Design",
+      "Product Storytelling",
+      "Visual Direction"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "HYYPP website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/hypp-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 4441
+    }
+  },
+  {
+    "id": "sutraa-ai",
+    "brand": "SUTRAAai",
+    "title": "SUTRAAai — Complex services. A clear introduction.",
+    "role": "UI design in Figma: service structure, headline hierarchy and visual identity.",
+    "portfolioCard": {
+      "industry": "SOFTWARE SERVICES",
+      "discipline": "WEBSITE",
+      "title": "SUTRAAai — Complex services. A clear introduction.",
+      "summary": "A software-services website that makes a broad offering easy to understand, with structured service navigation and a visible meeting action.",
+      "tags": [
+        "Service Navigation",
+        "B2B",
+        "Figma"
+      ]
+    },
+    "industry": "Technology & Software",
+    "discipline": "Website design",
+    "summary": "A software-services website with a confident visual identity and a structured introduction to its offering.",
+    "idea": "Make a broad software-development proposition easier to understand and give prospective partners clear routes into the company’s services.",
+    "direction": "A low-poly character and blue accents introduce the technology theme. A structured service menu, strong headline hierarchy, and a visible meeting action support a clear business-facing presentation.",
+    "outcome": "Service discovery, confident positioning, and a visible next step for prospective partners.",
+    "scope": [
+      "Website UI Design",
+      "Service Navigation",
+      "Visual Hierarchy"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "SUTRAAai website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/sutraa-ai-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 4969
+    }
+  },
+  {
+    "id": "dawdle",
+    "brand": "Dawdle",
+    "title": "Dawdle — The journey starts with possibility.",
+    "role": "UI design in Figma: page structure, visual style and travel discovery sections.",
+    "portfolioCard": {
+      "industry": "TRAVEL",
+      "discipline": "WEBSITE",
+      "title": "Dawdle — The journey starts with possibility.",
+      "summary": "A lively travel website that makes discovering destinations and trip styles feel inviting and easy to follow.",
+      "tags": [
+        "Travel",
+        "Visual Storytelling",
+        "Figma"
+      ]
+    },
+    "industry": "Travel & Tourism",
+    "discipline": "Website design",
+    "summary": "A lively travel website that makes discovery feel inviting, organised, and full of character.",
+    "idea": "Introduce the travel brand with a sense of possibility while keeping destinations, trip styles, and further discovery easy to find.",
+    "direction": "Bright travel imagery, orange luggage, illustrated details, and green calls to action give the page energy. Clear navigation and alternating content sections keep the story easy to follow.",
+    "outcome": "Travel inspiration, readable brand storytelling, and approachable destination discovery.",
+    "scope": [
+      "Website UI Design",
+      "Travel Discovery",
+      "Visual Storytelling"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "Dawdle website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/dawdle-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 6423
+    }
+  },
+  {
+    "id": "pride-of-africa",
+    "brand": "Pride of Africa",
+    "title": "Pride of Africa — Culture at the heart of the brand.",
+    "role": "UI design + front-end development. Designed the brand-led layout and built the responsive website.",
+    "portfolioCard": {
+      "industry": "RETAIL & SERVICES",
+      "discipline": "WEBSITE",
+      "title": "Pride of Africa — Culture at the heart of the brand.",
+      "summary": "An illustrated brand website that connects cultural identity with two clear journeys: shopping and business services.",
+      "tags": [
+        "Brand Expression",
+        "User Journeys",
+        "Front-end"
+      ]
+    },
+    "industry": "Retail & Business Services",
+    "discipline": "Website design",
+    "summary": "A rich, illustrated website that connects cultural character with shopping and service discovery.",
+    "idea": "Bring the brand’s cultural identity into the first impression while making its retail and business-service paths easy to recognise.",
+    "direction": "Warm ochre, cultural patterning, and an expressive illustration give the page a strong identity. Distinct shopping and consultation actions lead into a clearly grouped business-services section.",
+    "outcome": "Cultural identity, distinct user journeys, and a memorable brand introduction.",
+    "scope": [
+      "Website UI Design",
+      "Brand Expression",
+      "Service Presentation"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "Pride of Africa website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/pride-of-africa-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 5604
+    }
+  },
+  {
+    "id": "fairplay-giveaways",
+    "brand": "FairPlay Giveaways",
+    "title": "FairPlay Giveaways — Excitement with a clear next step.",
+    "role": "UI design + front-end development. Designed the campaign page and built it responsive across devices.",
+    "portfolioCard": {
+      "industry": "PROMOTIONS",
+      "discipline": "WEBSITE",
+      "title": "FairPlay Giveaways — Excitement with a clear next step.",
+      "summary": "A bold campaign website that makes the offer easy to understand, with visible entry actions and clear membership information.",
+      "tags": [
+        "Landing Page",
+        "Conversion",
+        "Front-end"
+      ]
+    },
+    "industry": "Promotions & Membership",
+    "discipline": "Website design",
+    "summary": "A bold promotional website that pairs an energetic campaign hero with visible entry and membership information.",
+    "idea": "Make the promotional offer easy to understand while keeping entry actions, membership information, and supporting details visible.",
+    "direction": "High-contrast campaign typography, gold and blue accents, and a prominent entry action make the offer easy to scan. Structured information cards introduce the platform below the hero.",
+    "outcome": "Campaign clarity, visible participation actions, and a structured platform introduction.",
+    "scope": [
+      "Website UI Design",
+      "Campaign Landing Page",
+      "Visual Hierarchy"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "FairPlay Giveaways website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/fairplay-giveaways-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 6880
+    }
+  },
+  {
+    "id": "cuu-long-fish",
+    "brand": "Cuu Long Fish",
+    "title": "Cuu Long Fish — A business story with deeper roots.",
+    "role": "UI design + front-end development. Structured the content and built the responsive website.",
+    "portfolioCard": {
+      "industry": "CORPORATE",
+      "discipline": "WEBSITE",
+      "title": "Cuu Long Fish — A business story with deeper roots.",
+      "summary": "A corporate website that introduces an aquaculture business with clear navigation to its products, company story and contact.",
+      "tags": [
+        "Corporate",
+        "Content Hierarchy",
+        "Front-end"
+      ]
+    },
+    "industry": "Seafood & Aquaculture",
+    "discipline": "Website design",
+    "summary": "A corporate website that uses place, product, and clear navigation to introduce an aquaculture business.",
+    "idea": "Give visitors a clear introduction to the company and an organised way to explore products, company information, and contact options.",
+    "direction": "A wide aquatic landscape grounds the brand in its industry. Indigo navigation, a prominent company headline, and a structured introduction establish a clear corporate information hierarchy.",
+    "outcome": "Company positioning, industry context, and organised product and information discovery.",
+    "scope": [
+      "Website UI Design",
+      "Corporate Website",
+      "Content Hierarchy"
+    ],
+    "sample": false,
+    "label": "Website design",
+    "art": "devices",
+    "category": "Website Design",
+    "image": "assets/images/projects/desktop-monitor.webp",
+    "imageAlt": "Cuu Long Fish website displayed inside a front-facing desktop monitor.",
+    "originalDesign": "assets/images/projects/cuu-long-fish-original.jpg",
+    "deviceScreen": {
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "corners": [
+        [
+          188,
+          86
+        ],
+        [
+          1350,
+          86
+        ],
+        [
+          1350,
+          710
+        ],
+        [
+          188,
+          710
+        ]
+      ],
+      "sourceWidth": 1248,
+      "sourceHeight": 5020
+    }
+  },
+  {
     "id": "jungle-treasures",
     "brand": "Jungle Treasures",
     "title": "Jungle Treasures — Enter the jungle. Follow the adventure.",
+    "portfolioCard": {
+      "industry": "ADVENTURE GAMES",
+      "discipline": "MOBILE GAME",
+      "title": "Jungle Treasures — Enter the jungle, follow the adventure.",
+      "summary": "An adventure game with a character-rich lobby, a focused play view and an offers area, all set in one jungle world.",
+      "role": "Full game UI design in Figma for a Devstree product: session lobby, gameplay HUD and offers screens in one consistent adventure identity.",
+      "tags": [
+        "Game Lobby",
+        "Gameplay HUD",
+        "World-building"
+      ]
+    },
     "industry": "Adventure & Arcade Games",
     "discipline": "Mobile game UI design",
     "summary": "An adventure-game interface with a character-rich session lobby, a focused play view, and a scrollable offers area in a shared jungle world.",
     "idea": "Carry a strong adventure identity from the first screen into play, while keeping session entry, movement controls, and offer discovery visually distinct.",
-    "direction": "A midnight blue setting, layered jungle artwork, luminous gold controls, and a recurring character connect the supplied screens. The offers view uses grouped cards to structure a longer content area.",
+    "direction": "A midnight blue setting, layered jungle artwork, luminous gold controls, and a recurring character connect every screen. The offers view uses grouped cards to structure a longer content area.",
     "outcome": "World-building consistency, clear play controls, and organised offer discovery.",
     "scope": [
       "Adventure Lobby",
@@ -190,431 +1854,26 @@
     }
   },
   {
-    "id": "hypp",
-    "brand": "HYYPP",
-    "title": "HYYPP — Where brands meet their next collaborators.",
-    "industry": "Creator Economy",
-    "discipline": "Website design",
-    "summary": "A distinctive influencer-platform landing page that introduces the proposition with clarity and energy.",
-    "idea": "Explain the connection between brands and creators quickly, then give visitors a clear route to exploring collaboration or the app.",
-    "direction": "A dark canvas and gold type create a distinctive identity. Product imagery, social-platform cues, app-store links, and a strong opening proposition introduce the platform without a dense interface.",
-    "outcome": "Proposition clarity, creator-brand positioning, and an engaging product introduction.",
-    "scope": [
-      "Landing Page Design",
-      "Product Storytelling",
-      "Visual Direction"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "HYYPP website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/hypp-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 4441
-    }
-  },
-  {
-    "id": "box-booking",
-    "brand": "Box Booking",
-    "title": "Box Booking — More play. Less planning.",
-    "industry": "Sports & Recreation",
-    "discipline": "Mobile app design",
-    "summary": "A venue-booking experience that connects nearby sports grounds, transparent rates, and a clear booking confirmation.",
-    "idea": "Help players find a suitable venue, compare the available spaces, and understand exactly what they have booked.",
-    "direction": "A dark interface, vivid lime actions, venue photography, and a ticket-style confirmation connect discovery with a recognisable booking flow.",
-    "outcome": "Venue discovery, rate comparison, and a clear booking receipt.",
-    "scope": [
-      "Venue Discovery",
-      "Booking Flow",
-      "Confirmation Design"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/box-booking-cover.png",
-    "imageAlt": "Box Booking original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/box-booking-original.png",
-    "mobilePresentation": {
-      "sourceFile": "BoxBookiing.png",
-      "sourceWidth": 1433,
-      "sourceHeight": 1367,
-      "sourceSha256": "1341482e7c8372033b32c474fed9dc3300f86bd5ae7a7a08232e77d62c3e46d9",
-      "device": "phone",
-      "background": "#e9f0de",
-      "ink": "#263c20",
-      "headline": "More play. Less planning.",
-      "index": 1,
-      "coverScreens": [
-        0,
-        1,
-        2
-      ],
-      "screens": [
-        {
-          "label": "Find a venue",
-          "rect": [
-            100,
-            100,
-            375,
-            1035
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Explore the arena",
-          "rect": [
-            529,
-            100,
-            375,
-            1167
-          ],
-          "previewOmittedRows": [720, 824],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Booking confirmation",
-          "rect": [
-            958,
-            100,
-            375,
-            812
-          ],
-          "viewportHeight": 812
-        }
-      ]
-    }
-  },
-  {
-    "id": "bunny-trails",
-    "brand": "Bunny Trails",
-    "title": "Bunny Trails — A little care. A bigger adventure.",
-    "industry": "Casual & Character-led Games",
-    "discipline": "Mobile game UI design",
-    "summary": "A character-led casual-game interface that connects a welcoming lobby, pet-care actions, and a referral area through an expressive woodland world.",
-    "idea": "Give players a recognisable character to connect with and a clear visual route from starting a session to understanding the game’s care and progress screens.",
-    "direction": "Warm orange controls, dimensional lettering, a consistent woodland setting, and expressive bunny artwork carry the game identity across the lobby, care view, and referral screen.",
-    "outcome": "Character consistency, clear session entry, and readable care and progress controls.",
-    "scope": [
-      "Game Lobby",
-      "Character & Care UI",
-      "Progress & Referrals"
-    ],
-    "sample": false,
-    "label": "Mobile game UI",
-    "art": "mobile",
-    "category": "Games",
-    "image": "assets/images/projects/games/bunny-trails-cover.png",
-    "imageAlt": "Bunny Trails original game screens presented in portrait graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/games/bunny-trails-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Bunny Trails.png",
-      "sourceWidth": 1462,
-      "sourceHeight": 1041,
-      "sourceSha256": "9a18dd7754c016d600db02a73f4fd7092055f2ad58929d579d32469f6dd884e0",
-      "device": "phone",
-      "background": "#162b24",
-      "ink": "#fff3d9",
-      "glow": "#d8a14d28",
-      "headline": "A little care. A bigger adventure.",
-      "index": 1,
-      "coverScreens": [
-        0,
-        1,
-        2
-      ],
-      "screens": [
-        {
-          "label": "Welcome to Bunny Trails",
-          "rect": [
-            100,
-            100,
-            390,
-            841
-          ],
-          "viewportHeight": 841
-        },
-        {
-          "label": "Care and progress",
-          "rect": [
-            536,
-            100,
-            390,
-            841
-          ],
-          "viewportHeight": 841
-        },
-        {
-          "label": "Referral hub",
-          "rect": [
-            972,
-            100,
-            390,
-            841
-          ],
-          "viewportHeight": 841
-        }
-      ]
-    }
-  },
-  {
-    "id": "mint-and-oak",
-    "brand": "Mint & Oak",
-    "title": "Mint & Oak — Everyday essentials. A little personality.",
-    "industry": "E-commerce & Fashion",
-    "discipline": "Website design",
-    "summary": "An expressive storefront where product photography, category navigation, and brand storytelling work together.",
-    "idea": "Give everyday products a distinctive brand presence while keeping the path into browsing and shopping easy to recognise.",
-    "direction": "A moody photographic hero pairs bold product messaging with green accents. Clear product categories, a visible shop action, and a lighter brand-story section balance atmosphere with usability.",
-    "outcome": "Product discovery, editorial brand character, and a clear invitation to shop.",
-    "scope": [
-      "E-commerce UI Design",
-      "Product Discovery",
-      "Art Direction"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "Mint & Oak website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/mint-and-oak-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 5987
-    }
-  },
-  {
-    "id": "bucket",
-    "brand": "Bucket",
-    "title": "Bucket — Good places. Great plans.",
-    "industry": "Travel & Local Discovery",
-    "discipline": "Mobile app design",
-    "summary": "A place-saving app for collecting discoveries, organising personal buckets, and sharing plans with friends.",
-    "idea": "Turn scattered recommendations into useful collections that people can return to when they are ready to explore.",
-    "direction": "Warm cream surfaces, bright location markers, editorial photography, and clear visit states make discovery feel inviting and organised.",
-    "outcome": "Saved-place organisation, nearby discovery, and useful place details.",
-    "scope": [
-      "Place Discovery",
-      "Saved Collections",
-      "Place Details"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/bucket-cover.png",
-    "imageAlt": "Bucket original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/bucket-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Bucket List App.png",
-      "sourceWidth": 1584,
-      "sourceHeight": 1493,
-      "sourceSha256": "fd77e4df246343cb15216ee97567452f41c2f16ebc4e8816bbd5ee64a993de48",
-      "device": "phone",
-      "background": "#f8e9df",
-      "ink": "#8b3e27",
-      "headline": "Good places. Great plans.",
-      "index": 2,
-      "coverScreens": [
-        0,
-        1,
-        2
-      ],
-      "screens": [
-        {
-          "label": "Welcome to Bucket",
-          "rect": [
-            100,
-            104,
-            402,
-            874
-          ],
-          "viewportHeight": 870
-        },
-        {
-          "label": "Collections and nearby places",
-          "rect": [
-            591,
-            100,
-            402,
-            1293
-          ],
-          "viewportHeight": 870
-        },
-        {
-          "label": "Place details",
-          "rect": [
-            1082,
-            104,
-            402,
-            920
-          ],
-          "viewportHeight": 870
-        }
-      ]
-    }
-  },
-  {
-    "id": "homeworth",
-    "brand": "HomeWorth",
-    "title": "HomeWorth — Property cases. Clearly in view.",
-    "industry": "Property Operations",
-    "discipline": "Tablet app design",
-    "summary": "A tablet-oriented property workspace for finding cases, monitoring submission stages, and opening the next operational task.",
-    "idea": "Help a property team scan a busy workload and distinguish today’s work, overdue items, and cases that need further attention.",
-    "direction": "A blue-and-white interface, grouped workload counters, familiar search, and colour-coded status cards organise a dense operational view.",
-    "outcome": "Workload visibility, case status scanning, and clear next actions.",
-    "scope": [
-      "Tablet Workspace",
-      "Case Management",
-      "Status Hierarchy"
-    ],
-    "sample": false,
-    "label": "Tablet app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/homeworth-cover.png",
-    "imageAlt": "HomeWorth original app screens presented in tablet frames.",
-    "originalDesign": "assets/images/projects/mobile/homeworth-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Home Worth.png",
-      "sourceWidth": 2660,
-      "sourceHeight": 1464,
-      "sourceSha256": "bd1210c215510becabd8713e3f36c56299901efee159113fd63b4ba8fd3970af",
-      "device": "tablet",
-      "background": "#e3edf5",
-      "ink": "#164663",
-      "headline": "Property cases. Clearly in view.",
-      "index": 5,
-      "coverScreens": [
-        0,
-        1
-      ],
-      "screens": [
-        {
-          "label": "HomeWorth launch",
-          "rect": [
-            100,
-            100,
-            1180,
-            820
-          ],
-          "viewportHeight": 820
-        },
-        {
-          "label": "Property case workspace",
-          "rect": [
-            1380,
-            100,
-            1180,
-            1264
-          ],
-          "viewportHeight": 820
-        }
-      ]
-    }
-  },
-  {
-    "id": "easyprops",
-    "brand": "EasyProps",
-    "title": "EasyProps — A clearer way home.",
-    "industry": "Real Estate",
-    "discipline": "Website design",
-    "summary": "A property-discovery interface built around useful search, scannable listings, and an easier first step.",
-    "idea": "Make a large property offering easier to approach by putting location, property type, and search at the centre of the experience.",
-    "direction": "Indigo navigation anchors the page while a prominent search module, illustrated property categories, and consistent listing cards give visitors several clear ways to browse.",
-    "outcome": "Search clarity, comparable property information, and organised listing discovery.",
-    "scope": [
-      "Website UI Design",
-      "Property Search",
-      "Listing Design"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "EasyProps website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/easyprops-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 936,
-      "sourceHeight": 7906
-    },
-    "website": "https://www.easyprops.com/"
-  },
-  {
     "id": "housie-game",
     "brand": "Housie",
     "title": "Housie — Every number. A shared moment.",
+    "portfolioCard": {
+      "industry": "SOCIAL GAMES",
+      "discipline": "MOBILE GAME",
+      "title": "Housie — Every number, a shared moment.",
+      "summary": "A landscape social-housie game with room selection, a live number board, host interaction and a celebratory results screen.",
+      "role": "Full game UI design in Figma for a Devstree product: lobby, live number board, host interaction and results with leaderboard.",
+      "tags": [
+        "Landscape UI",
+        "Social Gaming",
+        "Leaderboards"
+      ]
+    },
     "industry": "Social Bingo & Party Games",
     "discipline": "Mobile game UI design",
     "summary": "A landscape social-housie interface with room discovery, a number-board play view, host interaction, and a celebratory results screen.",
     "idea": "Make a social game easy to enter and follow by giving room selection, the active number board, and results their own clear visual roles.",
-    "direction": "A playful blue-to-violet palette, tactile lobby cards, a wide ticket board, and pink leaderboard highlights organise the supplied landscape screens without changing their proportions.",
+    "direction": "A playful blue-to-violet palette, tactile lobby cards, a wide ticket board, and pink leaderboard highlights organise the landscape screens.",
     "outcome": "Room selection, board readability, and a distinct results hierarchy.",
     "scope": [
       "Room Discovery",
@@ -686,212 +1945,24 @@
     }
   },
   {
-    "id": "trustvault",
-    "brand": "Trustvault",
-    "title": "Trustvault — Your assets. A clearer outlook.",
-    "industry": "Digital Assets & Wallets",
-    "discipline": "Mobile app design",
-    "summary": "A digital-asset wallet interface with visible wallet options, token balances, and grouped account settings.",
-    "idea": "Give a technically dense product a clear starting point and an organised way to browse assets and manage account preferences.",
-    "direction": "Black surfaces, sharp lime accents, and carefully grouped token rows create a focused interface with clear primary actions.",
-    "outcome": "Wallet-option clarity, asset scanning, and organised settings.",
-    "scope": [
-      "Wallet Onboarding",
-      "Token Dashboard",
-      "Account Settings"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/trustvault-cover.png",
-    "imageAlt": "Trustvault original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/trustvault-original.png",
-    "mobilePresentation": {
-      "sourceFile": "trustvault.png",
-      "sourceWidth": 1461,
-      "sourceHeight": 1026,
-      "sourceSha256": "8e8a62a1269a14b9417d1780298eb6a3644c30437a8134c5437b358e4100644b",
-      "device": "phone",
-      "background": "#edf0da",
-      "ink": "#465125",
-      "headline": "Your assets. A clearer outlook.",
-      "index": 12,
-      "coverScreens": [
-        0,
-        1,
-        2
-      ],
-      "screens": [
-        {
-          "label": "Choose a wallet",
-          "rect": [
-            100,
-            114,
-            375,
-            812
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Token overview",
-          "rect": [
-            543,
-            100,
-            375,
-            826
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Wallet settings",
-          "rect": [
-            987,
-            107,
-            374,
-            812
-          ],
-          "viewportHeight": 809
-        }
-      ]
-    }
-  },
-  {
-    "id": "mississauga-convention-centre",
-    "brand": "Mississauga Convention Centre",
-    "title": "Mississauga Convention Centre — An invitation to celebrate.",
-    "industry": "Events & Hospitality",
-    "discipline": "Website design",
-    "summary": "An elegant venue website that turns atmosphere, space, and practical details into a considered introduction.",
-    "idea": "Help visitors picture an event at the venue while giving them useful information and an obvious way to explore further.",
-    "direction": "Large event photography, generous serif typography, warm ivory, and muted gold create a premium tone. Event navigation and structured venue facts balance emotion with practical information.",
-    "outcome": "Atmosphere, venue discovery, and a clear route towards an event enquiry.",
-    "scope": [
-      "Website UI Design",
-      "Hospitality Design",
-      "Visual Storytelling"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "Mississauga Convention Centre website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/mississauga-convention-centre-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 7719
-    },
-    "website": "https://mississaugaconvention.com/"
-  },
-  {
-    "id": "pwr",
-    "brand": "PWR",
-    "title": "PWR — Your next step. In focus.",
-    "industry": "Recruitment & Training",
-    "discipline": "Mobile app design",
-    "summary": "A recruitment and verification portal that makes application stages, training progress, and achievement systems visible.",
-    "idea": "Help candidates understand a multi-stage recruitment journey and recognise the tasks that need their attention next.",
-    "direction": "Dark panels, bright green progress indicators, a circular journey overview, and achievement cards give a complex process a consistent visual hierarchy.",
-    "outcome": "Application progress, next-step visibility, and training navigation.",
-    "scope": [
-      "Candidate Journey",
-      "Progress Dashboards",
-      "Training Experience"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/pwr-cover.png",
-    "imageAlt": "PWR original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/pwr-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Powerbak.png",
-      "sourceWidth": 1865,
-      "sourceHeight": 1884,
-      "sourceSha256": "34838995806784db3d4a79f71ae62df6c8f773ef7dadf97213451b69dcb04612",
-      "device": "phone",
-      "background": "#e4eee7",
-      "ink": "#285040",
-      "headline": "Your next step. In focus.",
-      "index": 10,
-      "coverScreens": [
-        0,
-        1,
-        2
-      ],
-      "screens": [
-        {
-          "label": "Start the journey",
-          "rect": [
-            100,
-            100,
-            390,
-            844
-          ],
-          "viewportHeight": 844
-        },
-        {
-          "label": "Candidate progress",
-          "rect": [
-            535,
-            100,
-            375,
-            1684
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Leaderboard",
-          "rect": [
-            955,
-            100,
-            390,
-            1238
-          ],
-          "viewportHeight": 844
-        },
-        {
-          "label": "Training and challenges",
-          "rect": [
-            1390,
-            100,
-            375,
-            1002
-          ],
-          "viewportHeight": 812
-        }
-      ]
-    }
-  },
-  {
     "id": "inu-poker",
     "brand": "INU Poker",
     "title": "INU Poker — At the table. In the moment.",
+    "portfolioCard": {
+      "industry": "CARD GAMES",
+      "discipline": "MOBILE GAME",
+      "title": "INU Poker — At the table, in the moment.",
+      "summary": "A multiplayer poker game that brings table selection, a live table and player statistics into one club-like visual system.",
+      "role": "Full game UI design in Figma for a Devstree product: table lobby, multiplayer table, and player profile and statistics screens.",
+      "tags": [
+        "Multiplayer UI",
+        "Table Readability",
+        "Player Stats"
+      ]
+    },
     "industry": "Social Card Games",
     "discipline": "Mobile game UI design",
-    "summary": "A poker-interface study bringing lobby choices, an immersive multiplayer table, and a player-statistics view into one visual system.",
+    "summary": "A multiplayer poker game bringing lobby choices, an immersive multiplayer table, and a player-statistics view into one visual system.",
     "idea": "Keep the route from choosing a table to reading the current hand clear, while giving player information and table actions recognisable places.",
     "direction": "Deep green environments, warm gold accents, character portraits, and high-contrast cards create a club-like atmosphere while separating table state, player identities, and available actions.",
     "outcome": "Lobby hierarchy, table-state readability, and clearly grouped player statistics.",
@@ -958,213 +2029,50 @@
     }
   },
   {
-    "id": "dawdle",
-    "brand": "Dawdle",
-    "title": "Dawdle — The journey starts with possibility.",
-    "industry": "Travel & Tourism",
-    "discipline": "Website design",
-    "summary": "A lively travel website that makes discovery feel inviting, organised, and full of character.",
-    "idea": "Introduce the travel brand with a sense of possibility while keeping destinations, trip styles, and further discovery easy to find.",
-    "direction": "Bright travel imagery, orange luggage, illustrated details, and green calls to action give the page energy. Clear navigation and alternating content sections keep the story easy to follow.",
-    "outcome": "Travel inspiration, readable brand storytelling, and approachable destination discovery.",
-    "scope": [
-      "Website UI Design",
-      "Travel Discovery",
-      "Visual Storytelling"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "Dawdle website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/dawdle-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 6423
-    }
-  },
-  {
-    "id": "salam-chat",
-    "brand": "Salam Chat",
-    "title": "Salam Chat — One community. More possibilities.",
-    "industry": "Social Commerce",
-    "discipline": "Mobile app design",
-    "summary": "A community-focused interface connecting a social feed, marketplace browsing, a wallet overview, and a creator profile.",
-    "idea": "Give several everyday product areas a recognisable shared structure while keeping each screen’s most useful actions easy to find.",
-    "direction": "Soft green surfaces, distinct card groups, large imagery, and consistent navigation connect social expression with commerce and account information.",
-    "outcome": "A coherent multi-feature experience across community, shopping, wallet, and profile screens.",
-    "scope": [
-      "Community Feed",
-      "Marketplace UI",
-      "Wallet & Profile"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/salam-chat-cover.png",
-    "imageAlt": "Salam Chat original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/salam-chat-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Salam Chat.png",
-      "sourceWidth": 1853,
-      "sourceHeight": 2043,
-      "sourceSha256": "cf8c17115debf2565e626145d176f50007506f7a706786dd3c137bd30560aeb0",
-      "device": "phone",
-      "background": "#e5f0e5",
-      "ink": "#315a38",
-      "headline": "One community. More possibilities.",
-      "index": 11,
-      "coverScreens": [
-        0,
-        2,
-        3
-      ],
-      "screens": [
-        {
-          "label": "Community feed",
-          "rect": [
-            100,
-            100,
-            375,
-            1843
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Explore the marketplace",
-          "rect": [
-            526,
-            100,
-            375,
-            1014
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Wallet overview",
-          "rect": [
-            952,
-            100,
-            375,
-            1092
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Creator profile",
-          "rect": [
-            1378,
-            100,
-            375,
-            954
-          ],
-          "viewportHeight": 812
-        }
+    "id": "bunny-trails",
+    "brand": "Bunny Trails",
+    "title": "Bunny Trails — A little care. A bigger adventure.",
+    "portfolioCard": {
+      "industry": "CASUAL GAMES",
+      "discipline": "MOBILE GAME",
+      "title": "Bunny Trails — A little care, a bigger adventure.",
+      "summary": "A character-led casual game that connects a welcoming lobby, pet-care actions and a referral area in one woodland world.",
+      "role": "Full game UI design in Figma for a Devstree product: lobby, care and progress, and referral screens built around a consistent bunny character.",
+      "tags": [
+        "Character UI",
+        "Casual Games",
+        "Progress Screens"
       ]
-    }
-  },
-  {
-    "id": "devstree",
-    "brand": "DevsTree",
-    "title": "DevsTree — Technology, made approachable.",
-    "industry": "Technology & IT Services",
-    "discipline": "Website design",
-    "summary": "A technology-services website that brings a broad offering into one clear, confident brand story.",
-    "idea": "Help prospective partners understand the company’s technology offering and find a clear route to exploring the work or starting a conversation.",
-    "direction": "A sculptural robotic-hand hero establishes the technology theme. A restrained red accent, floating navigation, and a visible process section create structure around a broad service offering.",
-    "outcome": "Brand presence, service discovery, and a clear first point of contact.",
-    "scope": [
-      "Website UI Design",
-      "Service Presentation",
-      "Visual Hierarchy"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "DevsTree website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/devstree-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 6011
     },
-    "website": "https://www.devstree.com/"
-  },
-  {
-    "id": "hyppe",
-    "brand": "Hyppe",
-    "title": "Hyppe — Great brands. The right creators.",
-    "industry": "Creator Economy",
-    "discipline": "Mobile app design",
-    "summary": "A creator-collaboration interface for discovering campaigns, browsing opportunities, and exploring model bookings.",
-    "idea": "Make varied brand opportunities easier to browse and give creators a clear way to recognise relevant collaborations.",
-    "direction": "Charcoal surfaces, warm gold accents, generous editorial type, and image-led campaign cards give the marketplace a considered visual identity.",
-    "outcome": "Opportunity discovery, campaign categories, and model-booking presentation.",
+    "industry": "Casual & Character-led Games",
+    "discipline": "Mobile game UI design",
+    "summary": "A character-led casual-game interface that connects a welcoming lobby, pet-care actions, and a referral area through an expressive woodland world.",
+    "idea": "Give players a recognisable character to connect with and a clear visual route from starting a session to understanding the game’s care and progress screens.",
+    "direction": "Warm orange controls, dimensional lettering, a consistent woodland setting, and expressive bunny artwork carry the game identity across the lobby, care view, and referral screen.",
+    "outcome": "Character consistency, clear session entry, and readable care and progress controls.",
     "scope": [
-      "Creator Marketplace",
-      "Campaign Discovery",
-      "Booking Categories"
+      "Game Lobby",
+      "Character & Care UI",
+      "Progress & Referrals"
     ],
     "sample": false,
-    "label": "Mobile app UI",
+    "label": "Mobile game UI",
     "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/hyppe-cover.png",
-    "imageAlt": "Hyppe original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/hyppe-original.png",
+    "category": "Games",
+    "image": "assets/images/projects/games/bunny-trails-cover.png",
+    "imageAlt": "Bunny Trails original game screens presented in portrait graphite smartphone frames.",
+    "originalDesign": "assets/images/projects/games/bunny-trails-original.png",
     "mobilePresentation": {
-      "sourceFile": "Hyppe.png",
-      "sourceWidth": 1604,
-      "sourceHeight": 1126,
-      "sourceSha256": "a35b188049443e9c1761e0c3771ffb643d8556e078c5832d05fcbec217b60e3a",
+      "sourceFile": "Bunny Trails.png",
+      "sourceWidth": 1462,
+      "sourceHeight": 1041,
+      "sourceSha256": "9a18dd7754c016d600db02a73f4fd7092055f2ad58929d579d32469f6dd884e0",
       "device": "phone",
-      "background": "#f1e8d6",
-      "ink": "#725321",
-      "headline": "Great brands. The right creators.",
-      "index": 6,
+      "background": "#162b24",
+      "ink": "#fff3d9",
+      "glow": "#d8a14d28",
+      "headline": "A little care. A bigger adventure.",
+      "index": 1,
       "coverScreens": [
         0,
         1,
@@ -1172,576 +2080,34 @@
       ],
       "screens": [
         {
-          "label": "Creator introduction",
-          "rect": [
-            100,
-            100,
-            428,
-            926
-          ],
-          "viewportHeight": 926
-        },
-        {
-          "label": "Discover opportunities",
-          "rect": [
-            588,
-            100,
-            428,
-            926
-          ],
-          "viewportHeight": 926
-        },
-        {
-          "label": "Model bookings",
-          "rect": [
-            1076,
-            100,
-            428,
-            926
-          ],
-          "viewportHeight": 926
-        }
-      ]
-    }
-  },
-  {
-    "id": "sutraa-ai",
-    "brand": "SUTRAAai",
-    "title": "SUTRAAai — Complex services. A clear introduction.",
-    "industry": "Technology & Software",
-    "discipline": "Website design",
-    "summary": "A software-services website with a confident visual identity and a structured introduction to its offering.",
-    "idea": "Make a broad software-development proposition easier to understand and give prospective partners clear routes into the company’s services.",
-    "direction": "A low-poly character and blue accents introduce the technology theme. A structured service menu, strong headline hierarchy, and a visible meeting action support a clear business-facing presentation.",
-    "outcome": "Service discovery, confident positioning, and a visible next step for prospective partners.",
-    "scope": [
-      "Website UI Design",
-      "Service Navigation",
-      "Visual Hierarchy"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "SUTRAAai website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/sutraa-ai-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 4969
-    }
-  },
-  {
-    "id": "klub",
-    "brand": "Klub",
-    "title": "Klub — Find the night. Bring your people.",
-    "industry": "Nightlife & Events",
-    "discipline": "Mobile app design",
-    "summary": "A nightlife-booking journey that connects venue discovery, guest invitations, and a clear invitation confirmation.",
-    "idea": "Help a group move from choosing a place to inviting friends and understanding the next booking step.",
-    "direction": "Immersive nightlife photography, a dark map, and red-to-violet actions connect the atmosphere of an evening out with a practical group flow.",
-    "outcome": "Map-led discovery, guest selection, and invitation confirmation.",
-    "scope": [
-      "Venue Maps",
-      "Guest Invitations",
-      "Booking Journey"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/klub-cover.png",
-    "imageAlt": "Klub original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/klub-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Klub.png",
-      "sourceWidth": 1862,
-      "sourceHeight": 1012,
-      "sourceSha256": "a942abf4261d83d16ad567513253f46d8158823d7884e8d135a415eb40950bb4",
-      "device": "phone",
-      "background": "#eee4f0",
-      "ink": "#54345c",
-      "headline": "Find the night. Bring your people.",
-      "index": 8,
-      "coverScreens": [
-        0,
-        1,
-        3
-      ],
-      "screens": [
-        {
-          "label": "Start a night out",
-          "rect": [
-            100,
-            100,
-            375,
-            812
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Find a venue",
-          "rect": [
-            529,
-            100,
-            375,
-            812
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Invite friends",
-          "rect": [
-            958,
-            100,
-            375,
-            811
-          ],
-          "viewportHeight": 811
-        },
-        {
-          "label": "Invitations sent",
-          "rect": [
-            1387,
-            100,
-            375,
-            812
-          ],
-          "viewportHeight": 812
-        }
-      ]
-    }
-  },
-  {
-    "id": "pride-of-africa",
-    "brand": "Pride of Africa",
-    "title": "Pride of Africa — Culture at the heart of the brand.",
-    "industry": "Retail & Business Services",
-    "discipline": "Website design",
-    "summary": "A rich, illustrated website that connects cultural character with shopping and service discovery.",
-    "idea": "Bring the brand’s cultural identity into the first impression while making its retail and business-service paths easy to recognise.",
-    "direction": "Warm ochre, cultural patterning, and an expressive illustration give the page a strong identity. Distinct shopping and consultation actions lead into a clearly grouped business-services section.",
-    "outcome": "Cultural identity, distinct user journeys, and a memorable brand introduction.",
-    "scope": [
-      "Website UI Design",
-      "Brand Expression",
-      "Service Presentation"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "Pride of Africa website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/pride-of-africa-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 5604
-    }
-  },
-  {
-    "id": "yomo",
-    "brand": "Yomo",
-    "title": "Yomo — Stay connected. Stay in control.",
-    "industry": "Telecom & Self Service",
-    "discipline": "Mobile app design",
-    "summary": "A telecom self-service experience for signing in, reviewing balances, and understanding bundle usage and history.",
-    "idea": "Make essential mobile-account information easy to scan and give people clear routes to recharge, review, and manage a plan.",
-    "direction": "Dark surfaces, green account highlights, separated balance cards, and a clear usage graphic organise practical everyday account tasks.",
-    "outcome": "Balance visibility, bundle usage, and straightforward recharge navigation.",
-    "scope": [
-      "Account Access",
-      "Balance Dashboard",
-      "Bundle Management"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/yomo-cover.png",
-    "imageAlt": "Yomo original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/yomo-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Yomo.png",
-      "sourceWidth": 1429,
-      "sourceHeight": 1455,
-      "sourceSha256": "1c728bcdc9e894eed674ea92dad5c300518bc925732c0275353ee7a69ddab1b0",
-      "device": "phone",
-      "background": "#e8eee0",
-      "ink": "#36552d",
-      "headline": "Stay connected. Stay in control.",
-      "index": 13,
-      "coverScreens": [
-        0,
-        1,
-        2
-      ],
-      "screens": [
-        {
-          "label": "Sign in to Yomo",
-          "rect": [
-            100,
-            100,
-            375,
-            820
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Balances and quick actions",
-          "rect": [
-            527,
-            100,
-            375,
-            1255
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Bundle usage and history",
-          "rect": [
-            954,
-            100,
-            375,
-            942
-          ],
-          "viewportHeight": 812
-        }
-      ]
-    }
-  },
-  {
-    "id": "fairplay-giveaways",
-    "brand": "FairPlay Giveaways",
-    "title": "FairPlay Giveaways — Excitement with a clear next step.",
-    "industry": "Promotions & Membership",
-    "discipline": "Website design",
-    "summary": "A bold promotional website that pairs an energetic campaign hero with visible entry and membership information.",
-    "idea": "Make the promotional offer easy to understand while keeping entry actions, membership information, and supporting details visible.",
-    "direction": "High-contrast campaign typography, gold and blue accents, and a prominent entry action make the offer easy to scan. Structured information cards introduce the platform below the hero.",
-    "outcome": "Campaign clarity, visible participation actions, and a structured platform introduction.",
-    "scope": [
-      "Website UI Design",
-      "Campaign Landing Page",
-      "Visual Hierarchy"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "FairPlay Giveaways website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/fairplay-giveaways-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 6880
-    }
-  },
-  {
-    "id": "klerdy",
-    "brand": "Klerdy",
-    "title": "Klerdy — Market signals. A clearer view.",
-    "industry": "Prediction Markets",
-    "discipline": "Mobile app design",
-    "summary": "A prediction-market interface that brings market browsing, probability displays, and a visible leaderboard into one dark visual system.",
-    "idea": "Give a dense market experience a clear hierarchy so people can distinguish categories, compare displayed probabilities, and explore rankings.",
-    "direction": "Electric green highlights, compact market cards, contrasting probability graphics, and a character-led introduction create a distinctive product language.",
-    "outcome": "Market scanning, probability hierarchy, and leaderboard presentation.",
-    "scope": [
-      "Market Browsing",
-      "Data Visualisation",
-      "Leaderboards"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/klerdy-cover.png",
-    "imageAlt": "Klerdy original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/klerdy-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Klerdy.png",
-      "sourceWidth": 1439,
-      "sourceHeight": 1450,
-      "sourceSha256": "b7bf2eb7b719250317ab669eb9330c41c10f983c5aa266daa9017efb7ceb6c03",
-      "device": "phone",
-      "background": "#e2eee3",
-      "ink": "#244d32",
-      "headline": "Market signals. A clearer view.",
-      "index": 7,
-      "coverScreens": [
-        0,
-        1,
-        2
-      ],
-      "screens": [
-        {
-          "label": "Welcome to Klerdy",
-          "rect": [
-            100,
-            100,
-            375,
-            812
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Browse markets",
-          "rect": [
-            532,
-            100,
-            375,
-            1250
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Global leaderboard",
-          "rect": [
-            964,
-            100,
-            375,
-            1109
-          ],
-          "viewportHeight": 812
-        }
-      ]
-    }
-  },
-  {
-    "id": "cuu-long-fish",
-    "brand": "Cuu Long Fish",
-    "title": "Cuu Long Fish — A business story with deeper roots.",
-    "industry": "Seafood & Aquaculture",
-    "discipline": "Website design",
-    "summary": "A corporate website that uses place, product, and clear navigation to introduce an aquaculture business.",
-    "idea": "Give visitors a clear introduction to the company and an organised way to explore products, company information, and contact options.",
-    "direction": "A wide aquatic landscape grounds the brand in its industry. Indigo navigation, a prominent company headline, and a structured introduction establish a clear corporate information hierarchy.",
-    "outcome": "Company positioning, industry context, and organised product and information discovery.",
-    "scope": [
-      "Website UI Design",
-      "Corporate Website",
-      "Content Hierarchy"
-    ],
-    "sample": false,
-    "label": "Website design",
-    "art": "devices",
-    "category": "Website Design",
-    "image": "assets/images/projects/desktop-monitor.webp",
-    "imageAlt": "Cuu Long Fish website displayed inside a front-facing desktop monitor.",
-    "originalDesign": "assets/images/projects/cuu-long-fish-original.jpg",
-    "deviceScreen": {
-      "referenceWidth": 1536,
-      "referenceHeight": 1024,
-      "corners": [
-        [
-          188,
-          86
-        ],
-        [
-          1350,
-          86
-        ],
-        [
-          1350,
-          710
-        ],
-        [
-          188,
-          710
-        ]
-      ],
-      "sourceWidth": 1248,
-      "sourceHeight": 5020
-    }
-  },
-  {
-    "id": "hello-date",
-    "brand": "hello.date",
-    "title": "hello.date — A first hello. A new possibility.",
-    "industry": "Dating & Social Discovery",
-    "discipline": "Mobile app design",
-    "summary": "A dating interface that combines profile discovery, expressive interaction controls, and clearly grouped account preferences.",
-    "idea": "Make the transition from a first impression to a possible connection clear, while giving people visible control over their preferences.",
-    "direction": "Dark surfaces, vivid pink accents, immersive profile photography, and distinct settings groups balance personality with interface structure.",
-    "outcome": "Profile discovery, recognisable connection actions, and clear preference controls.",
-    "scope": [
-      "Onboarding",
-      "Profile Discovery",
-      "Account Preferences"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/hello-date-cover.png",
-    "imageAlt": "hello.date original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/hello-date-original.png",
-    "mobilePresentation": {
-      "sourceFile": "Hello.Date.png",
-      "sourceWidth": 1425,
-      "sourceHeight": 2665,
-      "sourceSha256": "2a3ddaada5394cbf3daa400b262b8fc8272d0e90d22cfb3e016f35063e3eca39",
-      "device": "phone",
-      "background": "#f6e2eb",
-      "ink": "#7d2349",
-      "headline": "A first hello. A new possibility.",
-      "index": 4,
-      "coverScreens": [
-        0,
-        1,
-        2
-      ],
-      "screens": [
-        {
-          "label": "A first hello",
-          "rect": [
-            100,
-            100,
-            375,
-            812
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Discover profiles",
-          "rect": [
-            524,
-            100,
-            375,
-            812
-          ],
-          "viewportHeight": 812
-        },
-        {
-          "label": "Preferences and settings",
-          "rect": [
-            950,
-            100,
-            375,
-            2465
-          ],
-          "viewportHeight": 812
-        }
-      ]
-    }
-  },
-  {
-    "id": "famlee",
-    "brand": "Famlee",
-    "title": "Famlee — Little moments. Kept close.",
-    "industry": "Social & Shared Memories",
-    "discipline": "Mobile app design",
-    "summary": "A photo-led social experience for browsing memories by date and opening the stories behind a shared moment.",
-    "idea": "Give personal photos and their context a clear home, with an easy route from a dated memory to its full post.",
-    "direction": "A calm off-white canvas, bold pink creation controls, a date-based timeline, and large photographs keep people and their memories at the centre.",
-    "outcome": "A visible memory timeline, expressive photo browsing, and focused post details.",
-    "scope": [
-      "Memory Timeline",
-      "Photo Stories",
-      "Social Interactions"
-    ],
-    "sample": false,
-    "label": "Mobile app UI",
-    "art": "mobile",
-    "category": "Mobile App",
-    "image": "assets/images/projects/mobile/famlee-cover.png",
-    "imageAlt": "Famlee original app screens presented in graphite smartphone frames.",
-    "originalDesign": "assets/images/projects/mobile/famlee-original.png",
-    "mobilePresentation": {
-      "sourceFile": "famlee.png",
-      "sourceWidth": 1031,
-      "sourceHeight": 1044,
-      "sourceSha256": "1773f645d3e3c5ea7eac7ab85bbf2704887d182a15010cbc34a5c1b8a88b2bd8",
-      "device": "phone",
-      "background": "#f4e6ec",
-      "ink": "#7c334d",
-      "headline": "Little moments. Kept close.",
-      "index": 3,
-      "coverScreens": [
-        0,
-        1
-      ],
-      "screens": [
-        {
-          "label": "Memory timeline",
+          "label": "Welcome to Bunny Trails",
           "rect": [
             100,
             100,
             390,
-            844
+            841
           ],
-          "viewportHeight": 844
+          "viewportHeight": 841
         },
         {
-          "label": "A shared moment",
+          "label": "Care and progress",
           "rect": [
-            541,
+            536,
             100,
             390,
-            844
+            841
           ],
-          "viewportHeight": 844
+          "viewportHeight": 841
+        },
+        {
+          "label": "Referral hub",
+          "rect": [
+            972,
+            100,
+            390,
+            841
+          ],
+          "viewportHeight": 841
         }
       ]
     }

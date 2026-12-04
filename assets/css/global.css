@@ -65,14 +65,14 @@ button {
   font: inherit;
 }
 
-a:focus-visible, button:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 6px;
+:where(a, button, [role="button"], .tool-card):focus-visible {
+  outline: 2px solid var(--button-accent);
+  outline-offset: 3px;
+  border-radius: inherit;
+  scroll-margin-block: calc(var(--header-height) + 8px) 8px;
 }
 
-button:focus-visible, .portfolio-button:focus-visible, .contact-cta:focus-visible {
-  outline-color: var(--button-accent);
-}
+html:has(:focus-visible) { scroll-behavior: auto; }
 
 .skip-link {
   position: absolute;
@@ -103,6 +103,9 @@ button:focus-visible, .portfolio-button:focus-visible, .contact-cta:focus-visibl
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--accent);
   font-size: 20px;
   font-weight: 700;
@@ -113,7 +116,11 @@ button:focus-visible, .portfolio-button:focus-visible, .contact-cta:focus-visibl
 
 .brand-lastname {
   color: var(--text);
+  margin-inline-start: .25em;
 }
+
+.site-header-actions { display: flex; align-items: center; gap: 45px; }
+.header-menu { display: none; }
 
 nav {
   display: flex;
@@ -172,7 +179,6 @@ nav {
 }
 .resume-download svg { width: 18px; height: 18px; flex: 0 0 auto; }
 .resume-download:not(:disabled):hover { background: #ff632d; transform: translateY(-1px); box-shadow: 0 6px 16px #f04f1626; }
-.resume-download:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .resume-download:disabled { cursor: not-allowed; opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .resume-download { transition: none; } }
 
@@ -220,6 +226,8 @@ dialog p {
   nav {
     gap: 22px;
   }
+
+  .site-header-actions { gap: 22px; }
   
   .nav-link {
     font-size: var(--text-sm);
@@ -472,6 +480,12 @@ dialog p {
     opacity: 1;
     transform: none;
   }
+
+  .motion-ready .reveal:focus-within {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 .project-preview {
@@ -584,10 +598,6 @@ dialog p {
 }
 
 @media (max-width: 560px) {
-  .brand-lastname {
-    display: none;
-  }
-  
   .footer-name {
     display: block;
     max-width: 160px;
@@ -598,20 +608,83 @@ dialog p {
 
 @media (max-width: 560px) {
   .site-header { height: auto; flex-wrap: wrap; gap: 8px; padding-block: 12px; }
-  .site-header nav { width: 100%; justify-content: space-between; gap: 12px; }
+  .site-header-actions { width: 100%; gap: 12px; }
+  .site-header nav { flex: 1; justify-content: space-between; gap: 12px; }
   .resume-download { padding: 9px 14px; }
 }
 
+@media (max-width: 480px) {
+  .brand { font-size: 18px; }
+}
+
 @media (max-width: 360px) {
-  .site-header nav { gap: 6px; }
-  .resume-download { padding-inline: 12px; }
+  .site-header nav { gap: 5px; }
+  .site-header-actions { gap: 5px; }
+  .site-header .nav-link { font-size: 13px; }
+  .site-header .resume-download { gap: 7px; padding-inline: 9px; font-size: 14px; }
+}
+
+@media (pointer: coarse), (any-pointer: coarse) {
+  .nav-link, .footer-name {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-header.is-menu-ready {
+    height: var(--header-height);
+    flex-wrap: nowrap;
+    padding: 0 12px;
+  }
+  .site-header.is-menu-ready .brand { font-size: clamp(15px, 4.2vw, 18px); }
+  .site-header.is-menu-ready .site-header-actions { width: auto; gap: 8px; }
+  .site-header.is-menu-ready .resume-download { gap: 6px; padding-inline: 10px; font-size: 13px; }
+  .site-header.is-menu-ready .resume-download svg { width: 14px; height: 14px; }
+  .header-menu:not([hidden]) {
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 44px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--background);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .site-header.is-menu-ready nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    inset-inline: 12px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--background);
+    box-shadow: 0 10px 24px #171b2714;
+  }
+  .site-header.is-menu-open nav { display: flex; }
+  .site-header.is-menu-ready nav .nav-link { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; }
+  .header-menu .menu-close-icon,
+  .header-menu[aria-expanded="true"] .menu-open-icon { display: none; }
+  .header-menu[aria-expanded="true"] .menu-close-icon { display: block; }
+  #contact, #projects { --anchor-offset: calc(var(--header-height) + 12px); }
 }
 
 /* Keep anchor destinations below the sticky header on every screen size. */
-main section[id] { scroll-margin-top: 110px; }
+main section[id] { scroll-margin-top: var(--anchor-offset, 110px); }
 
 /* Project stories use the same readable type hierarchy as the portfolio. */
 .case-study-dialog { width: min(820px, calc(100% - 32px)); max-width: 820px; max-height: calc(100dvh - 48px); padding: clamp(20px, 4vw, 40px); border-radius: 24px; overflow-y: auto; }
+html:has(#project-dialog[open], .site-header.is-menu-open),
+html:has(#project-dialog[open], .site-header.is-menu-open) body { overflow: hidden; }
+.case-study-dialog { overscroll-behavior: contain; }
 .case-study-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
 .case-study-top .project-type { color: var(--muted); font-size: 14px; }
 .case-study-close { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; background: #fff; font-size: 26px; line-height: 1; cursor: pointer; }

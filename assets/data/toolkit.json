@@ -1,34 +1,34 @@
 {
+  "figjam": {
+    "name": "FigJam",
+    "description": "Every project starts here: user flows, sitemaps and early ideas mapped out with clients and developers before any screen is designed."
+  },
   "figma": {
     "name": "Figma",
-    "description": "A space to explore interfaces, build reusable components, and connect the details."
+    "description": "My main design tool for 8+ years: wireframes, clickable prototypes and component-based design systems, used for EasyProps, PWR and MitGo."
   },
   "photoshop": {
     "name": "Photoshop",
-    "description": "Refine images, compose website visuals, and give every detail a polished finish."
-  },
-  "illustrator": {
-    "name": "Illustrator",
-    "description": "Explore identities, vector illustrations, and the little details that give a project character."
-  },
-  "webflow": {
-    "name": "Webflow",
-    "description": "Turn visual ideas into responsive web experiences with a visual development workflow."
-  },
-  "wordpress": {
-    "name": "WordPress",
-    "description": "Build and manage adaptable websites, from thoughtful page layouts to everyday content publishing."
+    "description": "Photo editing, banners and mockups that give websites, apps and marketing creatives a finished look."
   },
   "html": {
     "name": "HTML & CSS",
-    "description": "Shape accessible structure and responsive presentation for the web."
+    "description": "Pixel-accurate, responsive layouts built from my own designs, including the EasyProps front-end and responsive email templates."
+  },
+  "tailwind": {
+    "name": "Tailwind CSS",
+    "description": "Utility-first styling to turn design-system components into consistent, production-ready code quickly."
   },
   "javascript": {
     "name": "JavaScript",
-    "description": "Connect the interface with meaningful interactions and responsive behavior."
+    "description": "Sliders, animations, interactive components and UI logic with JavaScript and jQuery."
   },
-  "figjam": {
-    "name": "FigJam",
-    "description": "Map user journeys, sketch possibilities, and shape a clear direction before moving into interface design."
+  "wordpress": {
+    "name": "WordPress",
+    "description": "Custom WordPress websites for 8+ years with Elementor, WPBakery, Divi and Avada, including theme customisation, plugin integration and performance tuning."
+  },
+  "git": {
+    "name": "Git",
+    "description": "Clean version history with Git, and safe live updates through FTP with FileZilla, so every change reaches production without surprises."
   }
 }

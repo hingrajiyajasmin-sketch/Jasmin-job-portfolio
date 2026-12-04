@@ -33,7 +33,9 @@
       crop.className = "mobile-screen-crop";
       crop.style.aspectRatio = `${width} / ${rows}`;
       const image = document.createElement("img");
-      image.src = enhancement ? enhancement.image : project.originalDesign;
+      image.src = enhancement
+        ? (enhancement.previewImage || enhancement.image)
+        : (project.previewDesign || project.originalDesign);
       image.alt = interactive && offset === 0 ? `${project.brand}: ${screen.label}.` : "";
       image.width = enhancement ? enhancement.width : presentation.sourceWidth;
       image.height = enhancement ? enhancement.height : presentation.sourceHeight;
@@ -92,9 +94,8 @@
     if (!project.mobilePresentation) return;
     const introduction = document.createElement("p");
     introduction.className = "mobile-study-note";
-    introduction.textContent = project.mobilePresentation.screens.some(screen => screen.enhancedSource)
-      ? "Explore the refined lobby alongside the original gameplay and results screens. Swipe across on a small screen, or view the original supplied design."
-      : project.mobilePresentation.device === "landscape-phone"
+    introduction.textContent = project.mobilePresentation.device === "landscape-phone" &&
+      !project.mobilePresentation.screens.some(screen => screen.enhancedSource)
       ? "Explore the original landscape game screens. Swipe across on a small screen, or open the original design for a larger view."
       : "Scroll inside a device for longer views, or swipe across on a small screen.";
     const gallery = document.createElement("div");

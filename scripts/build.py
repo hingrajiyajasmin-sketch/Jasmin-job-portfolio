@@ -21,13 +21,10 @@ def write_json_script(html, element_id, data):
 def main():
     projects = json.loads((ROOT / 'assets/data/portfolio-projects.json').read_text())
     toolkit = json.loads((ROOT / 'assets/data/toolkit.json').read_text())
-    for name in ('index.html', 'portfolio.html', 'contact.html'):
+    for name in ('index.html', 'portfolio.html'):
         page = ROOT / name
         html = page.read_text()
-        if name == 'contact.html':
-            settings = json.loads((ROOT / 'assets/data/contact.json').read_text())
-            html = write_json_script(html, 'contact-settings', settings)
-        elif name == 'portfolio.html':
+        if name == 'portfolio.html':
             html = render_catalog(html, ROOT)
         else:
             featured_ids = json.loads((ROOT / 'assets/data/featured-projects.json').read_text())
@@ -44,16 +41,6 @@ def main():
             html = re.sub(
                 r'<(?:button|a) class="resume-download"[^>]*>(.*?)</(?:button|a)>',
                 lambda match: '<button class="resume-download" type="button" disabled title="Resume PDF has not been added yet" aria-label="Resume download unavailable until PDF is added">' + match[1] + '</button>',
-                html, flags=re.S)
-        if resume.is_file():
-            html = re.sub(
-                r'<(?:button|a) class="contact-link"[^>]*data-resume-download[^>]*>(.*?)</(?:button|a)>',
-                lambda match: '<a class="contact-link" data-resume-download href="assets/documents/jasmin-hingrajiya-resume.pdf" download="Jasmin-Hingrajiya-Resume.pdf">' + match[1] + '</a>',
-                html, flags=re.S)
-        else:
-            html = re.sub(
-                r'<(?:button|a) class="contact-link"[^>]*data-resume-download[^>]*>(.*?)</(?:button|a)>',
-                lambda match: '<button class="contact-link" data-resume-download type="button" disabled title="Resume PDF has not been added yet" aria-label="Resume download unavailable until PDF is added">' + match[1] + '</button>',
                 html, flags=re.S)
         page.write_text(html)
         print(f'Updated {name} project data.')

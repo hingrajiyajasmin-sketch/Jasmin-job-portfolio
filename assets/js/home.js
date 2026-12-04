@@ -94,12 +94,13 @@
   }
 
   function initializeToolkit() {
+    const stack = document.getElementById("stack");
     const data = document.getElementById("toolkit-data");
-    const buttons = [...document.querySelectorAll("[data-tool]")];
-    if (!data || !buttons.length) return;
+    if (!stack || !data) return;
+    const buttons = [...stack.querySelectorAll(".tool-card[data-tool]")];
+    if (!buttons.length) return;
     const tools = JSON.parse(data.textContent);
-    const inspector = document.querySelector(".tool-inspector");
-    const icon = document.getElementById("inspector-icon");
+    const inspector = stack.querySelector(".tool-inspector");
     const name = document.getElementById("tool-name");
     const purpose = document.getElementById("tool-purpose");
     const note = document.getElementById("tool-note");
@@ -116,7 +117,6 @@
       note.textContent = tool.description;
       purpose.textContent = button.querySelector("small").textContent;
       inspector.dataset.selectedTool = button.dataset.tool;
-      icon.replaceChildren(button.querySelector(".tool-mark").cloneNode(true));
     }
 
     buttons.forEach((button) => button.addEventListener("click", () => select(button)));
@@ -144,9 +144,46 @@
     });
   }
 
+  function initializeHeroDetailDividers() {
+    const details = document.querySelector(".hero-profile-details");
+    if (!details || !("ResizeObserver" in window)) return;
+
+    const items = [...details.children];
+    const observer = new ResizeObserver(() => {
+      const bounds = items.map((item) => item.getBoundingClientRect());
+      items.forEach((item, index) => {
+        const previous = bounds[index - 1];
+        item.classList.toggle("shares-detail-line", Boolean(previous && bounds[index].top < previous.bottom));
+      });
+    });
+    observer.observe(details);
+    items.forEach((item) => observer.observe(item));
+  }
+
+  function initializeContactCopy() {
+    const status = document.getElementById("contact-copy-status");
+    if (!status || !navigator.clipboard?.writeText) return;
+
+    document.querySelectorAll("#contact [data-copy-contact]").forEach((link) => {
+      const value = link.textContent.trim();
+      link.title = `Copy ${link.dataset.copyContact.toLowerCase()}`;
+      link.addEventListener("click", async (event) => {
+        event.preventDefault();
+        try {
+          await navigator.clipboard.writeText(value);
+          status.textContent = `${link.dataset.copyContact} copied.`;
+        } catch {
+          status.textContent = "Couldn't copy. Select the text to copy it manually.";
+        }
+      });
+    });
+  }
+
   initializeBanner();
   initializeHeadlines();
   initializeToolkit();
   initializeProcess();
   initializeExperienceDurations();
+  initializeHeroDetailDividers();
+  initializeContactCopy();
 })();
